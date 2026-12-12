@@ -1,8 +1,8 @@
 {
  "meta": {
-  "mise_a_jour": "2026-12-11",
-  "date_export": "2026-12-11",
-  "nb_offres_export": 11365,
+  "mise_a_jour": "2026-12-12",
+  "date_export": "2026-12-12",
+  "nb_offres_export": 10860,
   "source": "La bonne alternance (offres collectées par La bonne alternance, France Travail et leurs partenaires)",
   "filieres": [
    {
@@ -508,57 +508,6 @@
    ],
    "date": "2026-12-01",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BSNY"
-  },
-  {
-   "id": "6b076c2d01bbb0090c4b3c07",
-   "source": "France Travail",
-   "titre": "Assistant Ressources Humaines (RH) (H/F)",
-   "entreprise": "MANPOWER FRANCE",
-   "siret": "42995529712771",
-   "categorie": "Grand Groupe",
-   "categorie_methode": "effectif",
-   "taille": "2 000 à 4 999 salariés",
-   "taille_min": 2000,
-   "naf": "Activités des agences de travail temporaire",
-   "idcc": 1090,
-   "convention": "Services de l'automobile",
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Lyon 8E Arrondissement",
-   "departement": "69",
-   "region": "84",
-   "lat": 45.733849,
-   "lon": 4.869511,
-   "bassin": "Lyon",
-   "contrat": [
-    "Professionnalisation"
-   ],
-   "duree_mois": 6,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1458,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 454,
-   "pouvoir_achat_ajuste": 1004,
-   "score_attractivite": 62.8,
-   "score_detail": {
-    "prestige": 23.8,
-    "remuneration": 14.0,
-    "missions": 15,
-    "cadre_vie": 10.0
-   },
-   "competences": [
-    "Gestion de projet",
-    "R&D / Innovation",
-    "Management",
-    "Excel",
-    "SIRH / paie"
-   ],
-   "date": "2026-11-25",
-   "url": "https://www.manpower.fr/offers/details/1101521853?partenaire=FRANCE_TRAVAIL"
   },
   {
    "id": "6b1b321d2520638729899312",
@@ -3486,55 +3435,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=GkAVCl&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85668671.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85668671"
   },
   {
-   "id": "6af718a86f8eb996b74c8665",
-   "source": "Veritone",
-   "titre": "Technicien d'études F/H",
-   "entreprise": "IDEX ENERGIES",
-   "siret": "31587164001769",
-   "categorie": "Grand Groupe",
-   "categorie_methode": "effectif",
-   "taille": "2 000 à 4 999 salariés",
-   "taille_min": 2000,
-   "naf": "Production d'électricité",
-   "idcc": 998,
-   "convention": "IDCC 998",
-   "filiere": "ingenierie",
-   "theme": "btp",
-   "rome": [
-    "F1117"
-   ],
-   "ville": "Nantes",
-   "departement": "44",
-   "region": "52",
-   "lat": 47.257683,
-   "lon": -1.529492,
-   "bassin": "Nantes / Saint-Nazaire",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 0,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 414,
-   "pouvoir_achat_ajuste": 753,
-   "score_attractivite": 46.0,
-   "score_detail": {
-    "prestige": 23.8,
-    "remuneration": 6.7,
-    "missions": 8,
-    "cadre_vie": 7.5
-   },
-   "competences": [
-    "CAO",
-    "Automatisme"
-   ],
-   "date": "2026-11-13",
-   "url": "https://www.aplitrak.com/?adid=SW5lcy5CZXJ0aGF1bHQuNTAxMzUuMTM2ODBAaWRleGZyLmFwbGl0cmFrLmNvbQ"
-  },
-  {
    "id": "6b16b227f06e1d7814c45a69",
    "source": "Veritone",
    "titre": "Technicien d'exploitation IT (F/H)",
@@ -4514,6 +4414,55 @@
    ],
    "date": "2026-11-13",
    "url": "https://r.holeest.com/redirect?jd_token=EPuSba&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84435312.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bfinance%252Caudit%26utm_content%3Dfluxbonnealternance%26utm_term%3D84435312"
+  },
+  {
+   "id": "6b00d1fdde83093b496ea8b4",
+   "source": "Hellowork",
+   "titre": "Alt - Assistant Recrutement H/F",
+   "entreprise": "GENERALI VIE",
+   "siret": "60206248102212",
+   "categorie": "Grand Groupe",
+   "categorie_methode": "effectif",
+   "taille": "2 000 à 4 999 salariés",
+   "taille_min": 2000,
+   "naf": "Assurance vie",
+   "idcc": 1672,
+   "convention": "Sociétés d'assurances",
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1502"
+   ],
+   "ville": "Saint-Denis",
+   "departement": "93",
+   "region": "11",
+   "lat": 48.927213,
+   "lon": 2.361465,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": "7",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 601,
+   "pouvoir_achat_ajuste": 566,
+   "score_attractivite": 44.2,
+   "score_detail": {
+    "prestige": 23.8,
+    "remuneration": 6.7,
+    "missions": 8,
+    "cadre_vie": 5.7
+   },
+   "competences": [
+    "R&D / Innovation",
+    "Excel"
+   ],
+   "date": "2026-11-20",
+   "url": "https://r.holeest.com/redirect?jd_token=MuNLde&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85721989.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85721989"
   },
   {
    "id": "6b0f525ddfc2c41b753ee690",
@@ -5903,7 +5852,7 @@
    "url": "https://r.holeest.com/redirect?jd_token=K0YFpB&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83779784.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83779784"
   },
   {
-   "id": "6b1b321d2520638729899308",
+   "id": "6b1c838b25206387298998c3",
    "source": "France Travail",
    "titre": "Hippopotamus - Assistant / Assistante de manager (H/F)",
    "entreprise": "Hippopotamus",
@@ -5947,7 +5896,7 @@
     "R&D / Innovation",
     "Management"
    ],
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "url": "https://recrutement.hippopotamus.fr/fr/annonce/4731141-alternance-assistant-manager-hf-88000-jeuxey?s_o=France+Travail&s_b=DigitalRecruiters"
   },
   {
@@ -6050,7 +5999,7 @@
     "International",
     "Management"
    ],
-   "date": "2026-11-09",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=EPFFOv&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83218896.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bfinance%252Caudit%26utm_content%3Dfluxbonnealternance%26utm_term%3D83218896"
   },
   {
@@ -6395,51 +6344,6 @@
    ],
    "date": "2026-12-08",
    "url": "https://r.holeest.com/redirect?jd_token=Lvteqs&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86291056.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86291056"
-  },
-  {
-   "id": "6b00d4aade83093b496eace2",
-   "source": "France Travail",
-   "titre": "Contrôleur qualité (H/F)",
-   "entreprise": "G E P CENTRE EST",
-   "siret": "45053310400045",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Autre mise à disposition de ressources humaines",
-   "idcc": 292,
-   "convention": "Plasturgie",
-   "filiere": "ingenierie",
-   "theme": "qualite",
-   "rome": [
-    "H1502"
-   ],
-   "ville": "Bellignat",
-   "departement": "01",
-   "region": "84",
-   "lat": 46.243566,
-   "lon": 5.632359,
-   "bassin": null,
-   "contrat": [
-    "Professionnalisation"
-   ],
-   "duree_mois": 6,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1458,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 288,
-   "pouvoir_achat_ajuste": 1170,
-   "score_attractivite": 41.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 14.0,
-    "missions": 4,
-    "cadre_vie": 11.7
-   },
-   "competences": [],
-   "date": "2026-11-19",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QGBB"
   },
   {
    "id": "6a4d7dd16a281b681b3d0ebc",
@@ -7287,56 +7191,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=pLavvH&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83837028.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D83837028"
   },
   {
-   "id": "6af4f51ccc766074572b827c",
-   "source": "ATS_Hellowork",
-   "titre": "ALTERNANCE GenAI Engineer Optimisation des Processus (F/H)/112026",
-   "entreprise": "SERMA TECHNOLOGIES",
-   "siret": "82411061300018",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "200 à 249 salariés",
-   "taille_min": 200,
-   "naf": "Analyses, essais et inspections techniques",
-   "idcc": 1635,
-   "convention": "IDCC 1635",
-   "filiere": "ingenierie",
-   "theme": "production",
-   "rome": [
-    "H1402"
-   ],
-   "ville": "Le Cheylas",
-   "departement": "38",
-   "region": "84",
-   "lat": 45.378909,
-   "lon": 5.999466,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": null,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 366,
-   "pouvoir_achat_ajuste": 801,
-   "score_attractivite": 39.5,
-   "score_detail": {
-    "prestige": 13.8,
-    "remuneration": 6.7,
-    "missions": 11,
-    "cadre_vie": 8.0
-   },
-   "competences": [
-    "Gestion de projet",
-    "Amélioration continue",
-    "Data / IA"
-   ],
-   "date": "2026-11-10",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6af4f51ccc766074572b827c/alternance-gen-ai-engineer-optimisation-des-processus-f-h-112026"
-  },
-  {
    "id": "6b127b3a2e02ec099f313828",
    "source": "Direct Emploi",
    "titre": "SDR / Business Developer en alternance (H/F)",
@@ -7435,55 +7289,6 @@
    ],
    "date": "2026-11-23",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TFRP"
-  },
-  {
-   "id": "6afcdd88ed6b081e27617ce8",
-   "source": "Hellowork",
-   "titre": "Chargé Hygiène Sécurité Environnement HSE en Alternance H/F",
-   "entreprise": "SOCIETE ENTRETIEN NETTOYAGE INDUSTRIEL",
-   "siret": "66203223400061",
-   "categorie": "Grand Groupe",
-   "categorie_methode": "effectif",
-   "taille": "2 000 à 4 999 salariés",
-   "taille_min": 2000,
-   "naf": "Activités des sièges sociaux",
-   "idcc": 3043,
-   "convention": "Entreprises de propreté",
-   "filiere": "ingenierie",
-   "theme": "qualite",
-   "rome": [
-    "H1302"
-   ],
-   "ville": "Créteil",
-   "departement": "94",
-   "region": "11",
-   "lat": 48.784506,
-   "lon": 2.452976,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": "6",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 624,
-   "pouvoir_achat_ajuste": 415,
-   "score_attractivite": 39.5,
-   "score_detail": {
-    "prestige": 23.8,
-    "remuneration": 3.5,
-    "missions": 8,
-    "cadre_vie": 4.2
-   },
-   "competences": [
-    "Amélioration continue",
-    "R&D / Innovation"
-   ],
-   "date": "2026-11-17",
-   "url": "https://r.holeest.com/redirect?jd_token=Hf51NL&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85610551.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85610551"
   },
   {
    "id": "6b0f1ea2dfc2c41b753ee5b2",
@@ -8031,58 +7836,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=HcnXQn&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83548215.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83548215"
   },
   {
-   "id": "6b10a3ee4ff2f5008fffcf51",
-   "source": "Hellowork",
-   "titre": "Chargé de Marketing H/F",
-   "entreprise": "BY MY CAR GROUP",
-   "siret": "51226130600017",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "Non diffusé",
-   "taille_min": null,
-   "naf": "Activités des sociétés holding",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1711"
-   ],
-   "ville": "Lunéville",
-   "departement": "54",
-   "region": "44",
-   "lat": 48.593492,
-   "lon": 6.497808,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": null,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 290,
-   "pouvoir_achat_ajuste": 877,
-   "score_attractivite": 38.5,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 15,
-    "cadre_vie": 8.8
-   },
-   "competences": [
-    "Gestion de projet",
-    "R&D / Innovation",
-    "CRM",
-    "Marketing digital",
-    "Excel"
-   ],
-   "date": "2026-11-26",
-   "url": "https://r.holeest.com/redirect?jd_token=JU2DL4&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85918055.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D85918055"
-  },
-  {
    "id": "6ad7e8b6697d75a5c9fd23e1",
    "source": "France Travail",
    "titre": "JCDecaux - Assistant / Assistante de direction (H/F)",
@@ -8467,58 +8220,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=LMoBtS&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84868458.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84868458"
   },
   {
-   "id": "6b1b2faa2520638729898f0d",
-   "source": "Hellowork",
-   "titre": "Alternant Développement Commercial - Business Developer H/F",
-   "entreprise": "OVELINK",
-   "siret": "87842412600018",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "10 à 19 salariés",
-   "taille_min": 10,
-   "naf": "Ingénierie, études techniques",
-   "idcc": 1486,
-   "convention": "Syntec (bureaux d'études)",
-   "filiere": "commerce",
-   "theme": "b2b",
-   "rome": [
-    "M1707"
-   ],
-   "ville": "Boulogne-Billancourt",
-   "departement": "92",
-   "region": "11",
-   "lat": 48.836976,
-   "lon": 2.242716,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Hybride",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 799,
-   "pouvoir_achat_ajuste": 368,
-   "score_attractivite": 38.2,
-   "score_detail": {
-    "prestige": 10.5,
-    "remuneration": 6.7,
-    "missions": 14,
-    "cadre_vie": 7
-   },
-   "competences": [
-    "Management",
-    "CRM",
-    "Négociation / prospection",
-    "Grands comptes / B2B",
-    "Reporting / contrôle"
-   ],
-   "date": "2026-12-10",
-   "url": "https://r.holeest.com/redirect?jd_token=M8r56V&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86378433.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86378433"
-  },
-  {
    "id": "6b07695201bbb0090c4b3844",
    "source": "EDF",
    "titre": "Alternance - Chargé de missions RH F/H",
@@ -8669,7 +8370,7 @@
     "Excel",
     "Reporting / contrôle"
    ],
-   "date": "2026-11-09",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=pJ4goH&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F79960392.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bgestion%26utm_content%3Dfluxbonnealternance%26utm_term%3D79960392"
   },
   {
@@ -8773,57 +8474,6 @@
    ],
    "date": "",
    "url": "https://www.leboncoin.fr/offres_d_emploi/3229185561.htm"
-  },
-  {
-   "id": "6af5def7c3367d6aa4c18d78",
-   "source": "offres_emploi_lba",
-   "titre": "Chargé(e) de Marketing International B2B (Global Merchant Marketing) | Edenred France",
-   "entreprise": "ITIC PARIS",
-   "siret": "33874853600046",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": 2691,
-   "convention": "IDCC 2691",
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1705"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.857929,
-   "lon": 2.392314,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 24,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 38.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 16,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "Gestion de projet",
-    "International",
-    "CRM",
-    "Grands comptes / B2B",
-    "Marketing digital"
-   ],
-   "date": "2026-11-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af5def7c3367d6aa4c18d78/chargé-e-de-marketing-international-b2-b-global-merchant-marketing-edenred-france"
   },
   {
    "id": "6afe2efcde83093b496e9c44",
@@ -9270,51 +8920,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=HZIMzy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85878253.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85878253"
   },
   {
-   "id": "6b1b32172520638729899182",
-   "source": "France Travail",
-   "titre": "Conseiller(e) Commercial(e) Sédentaire en alternance F/H - VITAL CONCEPT",
-   "entreprise": "VITAL CONCEPT",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": "Commerce de gros (commerce interentreprises) de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1410"
-   ],
-   "ville": "Loudéac",
-   "departement": "22",
-   "region": "53",
-   "lat": 48.172261,
-   "lon": -2.753746,
-   "bassin": null,
-   "contrat": [
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1458,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 316,
-   "pouvoir_achat_ajuste": 1142,
-   "score_attractivite": 37.4,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 14.0,
-    "missions": 4,
-    "cadre_vie": 11.4
-   },
-   "competences": [],
-   "date": "2026-12-10",
-   "url": "https://careers.werecruit.io/fr/vital-concept/offres/conseillere-commerciale-sedentaire-en-alternance-acbd05?utm_source=francetravail&utm_medium=job-board"
-  },
-  {
    "id": "6b0e03dbdfc2c41b753ee0a2",
    "source": "France Travail",
    "titre": "Contrôleur de gestion stagiaire (H/F)",
@@ -9464,7 +9069,7 @@
   {
    "id": "6b173b0b2cebe08e43e78a6e",
    "source": "Hellowork",
-   "titre": "Assistant·e Distribution Planner - Alternance Janvier 2027 - Etam H/F",
+   "titre": "Assistant·e Distribution Planner - Alternance Janvier 2027 H/F",
    "entreprise": "ETAM",
    "siret": "55201530706397",
    "categorie": "ETI / PME",
@@ -9868,6 +9473,53 @@
    "url": "https://r.holeest.com/redirect?jd_token=LNcB4L&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86330525.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86330525"
   },
   {
+   "id": "6b1c83892520638729899858",
+   "source": "France Travail",
+   "titre": "Conseiller Clientèle CDD (H/F)",
+   "entreprise": "CAISSE D'EPARGNE ET DE PREVOYANCE DE MIDI PYRENEES",
+   "siret": "38335459402349",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "1 000 à 1 999 salariés",
+   "taille_min": 1000,
+   "naf": "Autres intermédiations monétaires",
+   "idcc": 5005,
+   "convention": "IDCC 5005",
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "D1416"
+   ],
+   "ville": "Bagnères-De-Bigorre",
+   "departement": "65",
+   "region": "76",
+   "lat": 42.999349,
+   "lon": 0.128609,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 18,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 284,
+   "pouvoir_achat_ajuste": 883,
+   "score_attractivite": 37.0,
+   "score_detail": {
+    "prestige": 15.5,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 8.8
+   },
+   "competences": [
+    "Management"
+   ],
+   "date": "2026-12-11",
+   "url": "https://emea3.recruitmentplatform.com/apply-app/pages/application-form?jobId=Q7SFK026203F3VBQB7V8N8MO5-5411613&langCode=fr_FR&sType=France_Travail"
+  },
+  {
    "id": "6acffc800bdf06aea2985d2b",
    "source": "Hellowork",
    "titre": "Paso - Apprenti Chargé RH H/F",
@@ -10069,6 +9721,53 @@
    ],
    "date": "2026-12-08",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179945249W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export"
+  },
+  {
+   "id": "6b1c83892520638729899857",
+   "source": "France Travail",
+   "titre": "Conseiller Clientèle CDD (H/F)",
+   "entreprise": "CAISSE D'EPARGNE ET DE PREVOYANCE DE MIDI PYRENEES",
+   "siret": "38335459402349",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "1 000 à 1 999 salariés",
+   "taille_min": 1000,
+   "naf": "Autres intermédiations monétaires",
+   "idcc": 5005,
+   "convention": "IDCC 5005",
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "D1416"
+   ],
+   "ville": "Lourdes",
+   "departement": "65",
+   "region": "76",
+   "lat": 43.104761,
+   "lon": -0.046139,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 18,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 306,
+   "pouvoir_achat_ajuste": 861,
+   "score_attractivite": 36.8,
+   "score_detail": {
+    "prestige": 15.5,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 8.6
+   },
+   "competences": [
+    "Management"
+   ],
+   "date": "2026-12-11",
+   "url": "https://emea3.recruitmentplatform.com/apply-app/pages/application-form?jobId=Q7SFK026203F3VBQB7V8N8MO5-5411601&langCode=fr_FR&sType=France_Travail"
   },
   {
    "id": "6b188f172cebe08e43e79298",
@@ -10461,58 +10160,6 @@
    ],
    "date": "2026-06-29",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6a4427708f9d918ed5a9f772/assistant-juridique"
-  },
-  {
-   "id": "6ac6c25f9b5d06564c45dbbf",
-   "source": "Hellowork",
-   "titre": "Commercial Terrain H/F",
-   "entreprise": "Hezen",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "b2b",
-   "rome": [
-    "D1402"
-   ],
-   "ville": "Servon",
-   "departement": "77",
-   "region": "11",
-   "lat": 48.713549,
-   "lon": 2.592945,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 516,
-   "pouvoir_achat_ajuste": 651,
-   "score_attractivite": 36.2,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 15,
-    "cadre_vie": 6.5
-   },
-   "competences": [
-    "Gestion de projet",
-    "R&D / Innovation",
-    "Négociation / prospection",
-    "Grands comptes / B2B",
-    "Excel"
-   ],
-   "date": "2026-12-07",
-   "url": "https://r.holeest.com/redirect?jd_token=u36lzN&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84168148.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D84168148"
   },
   {
    "id": "6b0223a3de83093b496eb569",
@@ -10959,6 +10606,59 @@
    "url": "https://r.holeest.com/redirect?jd_token=LOygSy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86333765.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86333765"
   },
   {
+   "id": "6b1c8115252063872989957a",
+   "source": "ATS_Hellowork",
+   "titre": "Alternant(e) Marketing B2B & Communication",
+   "entreprise": "SUPRAERO EQUIPEMENT",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "marketing",
+   "rome": [
+    "M1718"
+   ],
+   "ville": "Boulogne-Billancourt",
+   "departement": "92",
+   "region": "11",
+   "lat": 48.836976,
+   "lon": 2.242716,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 799,
+   "pouvoir_achat_ajuste": 368,
+   "score_attractivite": 35.7,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 17,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "International",
+    "Data / IA",
+    "CRM",
+    "Grands comptes / B2B",
+    "Marketing digital",
+    "Excel"
+   ],
+   "date": "2026-12-10",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c8115252063872989957a/alternant-e-marketing-b2-b-amp-communication"
+  },
+  {
    "id": "6ada8bab83cbc16d5224330e",
    "source": "France Travail",
    "titre": "ASSISTANT ETUDES ET PROJETS - ALTERNANCE H/F",
@@ -11369,56 +11069,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b095bac171cda10bc30c4ad/commercial-commerciale"
   },
   {
-   "id": "6b188caa2cebe08e43e78f9c",
-   "source": "ATS_Hellowork",
-   "titre": "ASSISTANT COMMERCIAL H/F EN ALTERNANCE",
-   "entreprise": "REKTO FRANCE",
-   "siret": "81095615100031",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Activités des sociétés holding",
-   "idcc": 9999,
-   "convention": "IDCC 9999",
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1401"
-   ],
-   "ville": "La Farlède",
-   "departement": "83",
-   "region": "93",
-   "lat": 43.162324,
-   "lon": 6.041797,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": null,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 435,
-   "pouvoir_achat_ajuste": 732,
-   "score_attractivite": 35.3,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 10,
-    "cadre_vie": 7.3
-   },
-   "competences": [
-    "CRM",
-    "Négociation / prospection",
-    "Excel"
-   ],
-   "date": "2026-12-08",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b188caa2cebe08e43e78f9c/assistant-commercial-h-f-en-alternance"
-  },
-  {
    "id": "6a6a5d36e972dfce87f76c12",
    "source": "Bretagne Alternance - Agence 6tm",
    "titre": "Alternance Chargé(e) de mission - enjeux institutionnels, organisationnels, humains et financiers",
@@ -11465,6 +11115,58 @@
    ],
    "date": "2026-07-27",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6a6a5d36e972dfce87f76c12/alternance-chargé-e-de-mission-enjeux-institutionnels-organisationnels-humains-et-financiers"
+  },
+  {
+   "id": "6b1c81142520638729899573",
+   "source": "ATS_Hellowork",
+   "titre": "Alternant(e) Développement Commercial / Business Developer H/F",
+   "entreprise": "OVELINK",
+   "siret": "87842412600018",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "10 à 19 salariés",
+   "taille_min": 10,
+   "naf": "Ingénierie, études techniques",
+   "idcc": 1486,
+   "convention": "Syntec (bureaux d'études)",
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1410"
+   ],
+   "ville": "Boulogne-Billancourt",
+   "departement": "92",
+   "region": "11",
+   "lat": 48.836976,
+   "lon": 2.242716,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 799,
+   "pouvoir_achat_ajuste": 368,
+   "score_attractivite": 35.2,
+   "score_detail": {
+    "prestige": 10.5,
+    "remuneration": 6.7,
+    "missions": 14,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "Management",
+    "CRM",
+    "Négociation / prospection",
+    "Grands comptes / B2B",
+    "Reporting / contrôle"
+   ],
+   "date": "2026-12-10",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c81142520638729899573/alternant-e-développement-commercial-business-developer-h-f"
   },
   {
    "id": "6b10a3f24ff2f5008fffcfe1",
@@ -11610,6 +11312,55 @@
    ],
    "date": "2026-11-24",
    "url": "https://univet.fr/offre-emploi/emploi-alternant-assistant-formation-mougins-provence-alpes-cote-d-azur/"
+  },
+  {
+   "id": "6b1bbbe80e90dac97d6dd126",
+   "source": "OPCO EP",
+   "titre": "Responsable contrôle qualité",
+   "entreprise": "THALASSA EXCELLENCE",
+   "siret": "49268447700010",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "10 à 19 salariés",
+   "taille_min": 10,
+   "naf": "Transformation et conservation de poisson, de crustacés et de mollusques",
+   "idcc": 1589,
+   "convention": "IDCC 1589",
+   "filiere": "ingenierie",
+   "theme": "qualite",
+   "rome": [
+    "H1502"
+   ],
+   "ville": "Roncq",
+   "departement": "59",
+   "region": "32",
+   "lat": 50.747364,
+   "lon": 3.140166,
+   "bassin": "Lille",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 24,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 386,
+   "pouvoir_achat_ajuste": 781,
+   "score_attractivite": 35.0,
+   "score_detail": {
+    "prestige": 10.5,
+    "remuneration": 6.7,
+    "missions": 10,
+    "cadre_vie": 7.8
+   },
+   "competences": [
+    "Amélioration continue",
+    "Management",
+    "Excel"
+   ],
+   "date": "2026-12-11",
+   "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1bbbe8b77b45565941fac6"
   },
   {
    "id": "6adf8600bbefc38a6cecf88a",
@@ -11760,7 +11511,7 @@
    "url": "https://r.holeest.com/redirect?jd_token=JKzmBP&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86063232.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86063232"
   },
   {
-   "id": "6b104c3a688bf5201cbe6155",
+   "id": "6b1c32a10e90dac97d6dffe5",
    "source": "Talentplug",
    "titre": "Stagiaire Digitalisation des processus H/F",
    "entreprise": "VALIANCE",
@@ -11805,8 +11556,8 @@
     "Management",
     "Excel"
    ],
-   "date": "2026-12-02",
-   "url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=3a19ba59-fb82-425b-a2b0-a6cfbe3c2e2d"
+   "date": "2026-12-11",
+   "url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=db00bf70-7823-461c-a651-d365bcceef3f"
   },
   {
    "id": "6aff80c6de83093b496ea22c",
@@ -12496,7 +12247,7 @@
     "Gestion de projet",
     "Management"
    ],
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=I12Mdf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85369806.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85369806"
   },
   {
@@ -12690,6 +12441,58 @@
    ],
    "date": "2026-11-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216MJFJ"
+  },
+  {
+   "id": "6ac6c25f9b5d06564c45dbbf",
+   "source": "Hellowork",
+   "titre": "Commercial Terrain H/F",
+   "entreprise": "Hezen",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "D1402"
+   ],
+   "ville": "Servon",
+   "departement": "77",
+   "region": "11",
+   "lat": 48.713549,
+   "lon": 2.592945,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": null,
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 516,
+   "pouvoir_achat_ajuste": 651,
+   "score_attractivite": 34.2,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 15,
+    "cadre_vie": 4.5
+   },
+   "competences": [
+    "Gestion de projet",
+    "R&D / Innovation",
+    "Négociation / prospection",
+    "Grands comptes / B2B",
+    "Excel"
+   ],
+   "date": "2026-12-07",
+   "url": "https://r.holeest.com/redirect?jd_token=u36lzN&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84168148.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D84168148"
   },
   {
    "id": "6a8629a8334ed2d599cf8049",
@@ -13128,7 +12931,7 @@
     "Automatisme",
     "Négociation / prospection"
    ],
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=HbufVc&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85367887.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85367887"
   },
   {
@@ -13672,7 +13475,7 @@
     "Marketing digital",
     "Excel"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-11",
    "url": "https://www.meteojob.com/jobs/58147468?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
@@ -13818,7 +13621,7 @@
     "Data / IA",
     "R&D / Innovation"
    ],
-   "date": "2026-11-09",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=pJ64O3&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F79974640.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bfinance%252Caudit%26utm_content%3Dfluxbonnealternance%26utm_term%3D79974640"
   },
   {
@@ -13969,6 +13772,53 @@
    ],
    "date": "2026-11-23",
    "url": "https://www.jobposting.pro/emploi-2759274-120"
+  },
+  {
+   "id": "6af25482cc766074572b77b1",
+   "source": "France Travail",
+   "titre": "Chargé d'études en alternance (H/F)",
+   "entreprise": "GROUP EMPLOYEURS QUALIFICATION INSERTION",
+   "siret": "40300456700018",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "50 à 99 salariés",
+   "taille_min": 50,
+   "naf": "Construction d'autres bâtiments",
+   "idcc": 1596,
+   "convention": "IDCC 1596",
+   "filiere": "ingenierie",
+   "theme": "btp",
+   "rome": [
+    "F1117"
+   ],
+   "ville": "La Saulce",
+   "departement": "05",
+   "region": "93",
+   "lat": 44.429744,
+   "lon": 6.015656,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "4",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 284,
+   "pouvoir_achat_ajuste": 883,
+   "score_attractivite": 33.7,
+   "score_detail": {
+    "prestige": 12.2,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 8.8
+   },
+   "competences": [
+    "CAO"
+   ],
+   "date": "2026-11-09",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216FZGY"
   },
   {
    "id": "6b00d1fade83093b496ea82f",
@@ -14263,7 +14113,7 @@
     "SIRH / paie"
    ],
    "date": "2026-12-11",
-   "url": "https://www.lindustrie-recrute.fr/candidat/offre/844424?utm_source=NQ=="
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NCDY"
   },
   {
    "id": "6ad2244807575485f0057ed8",
@@ -14699,51 +14549,6 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GJGH"
   },
   {
-   "id": "6b076c2a01bbb0090c4b3b83",
-   "source": "France Travail",
-   "titre": "AES/AMP/AS/AP Alternance (H/F)",
-   "entreprise": "ASSOCIATION JEAN BAPTISTE THIERY",
-   "siret": "34841773400012",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "250 à 499 salariés",
-   "taille_min": 250,
-   "naf": "Hébergement médicalisé pour enfants handicapés",
-   "idcc": 413,
-   "convention": "IDCC 413",
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Maxéville",
-   "departement": "54",
-   "region": "44",
-   "lat": 48.707941,
-   "lon": 6.147492,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "3",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 330,
-   "pouvoir_achat_ajuste": 837,
-   "score_attractivite": 33.1,
-   "score_detail": {
-    "prestige": 14.0,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 8.4
-   },
-   "competences": [],
-   "date": "2026-11-25",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216WBWJ"
-  },
-  {
    "id": "6af3a325cc766074572b7a50",
    "source": "Hellowork",
    "titre": "Alternance - Conseiller Particulier H/F",
@@ -14789,7 +14594,7 @@
     "Automatisme",
     "Négociation / prospection"
    ],
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=HbnoU0&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85367906.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85367906"
   },
   {
@@ -15869,58 +15674,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=pJbIEr&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F78158448.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D78158448"
   },
   {
-   "id": "6ab841f5e1510c104cc3548e",
-   "source": "Hellowork",
-   "titre": "Commercial Auprès des Entreprises H/F",
-   "entreprise": "Ha Consult",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "b2b",
-   "rome": [
-    "D1402"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.859,
-   "lon": 2.347,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 32.7,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 14,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "Data / IA",
-    "CRM",
-    "Négociation / prospection",
-    "Excel",
-    "Reporting / contrôle"
-   ],
-   "date": "2026-11-25",
-   "url": "https://r.holeest.com/redirect?jd_token=pHKNUM&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83759820.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D83759820"
-  },
-  {
    "id": "6af3a326cc766074572b7a5f",
    "source": "Hellowork",
    "titre": "Stagiaire - Alternance Assistant Achats Matières Premières H/F",
@@ -16159,7 +15912,7 @@
     "cadre_vie": 6.4
    },
    "competences": [],
-   "date": "2026-11-09",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=KjpjhQ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83214885.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmode%26utm_content%3Dfluxbonnealternance%26utm_term%3D83214885"
   },
   {
@@ -16406,52 +16159,6 @@
    ],
    "date": "2026-11-20",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RKHV"
-  },
-  {
-   "id": "6af646276c7c8924df536cfa",
-   "source": "Hellowork",
-   "titre": "Apprenti Vente - Commerce H/F",
-   "entreprise": "LCOMMERCE",
-   "siret": "88273607700018",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "100 à 199 salariés",
-   "taille_min": 100,
-   "naf": "Vente à distance sur catalogue général",
-   "idcc": 2198,
-   "convention": "IDCC 2198",
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1403"
-   ],
-   "ville": "Lumbres",
-   "departement": "62",
-   "region": "32",
-   "lat": 50.706707,
-   "lon": 2.11448,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "3",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 283,
-   "pouvoir_achat_ajuste": 884,
-   "score_attractivite": 32.5,
-   "score_detail": {
-    "prestige": 13.0,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 8.8
-   },
-   "competences": [],
-   "date": "2026-11-12",
-   "url": "https://r.holeest.com/redirect?jd_token=HcDIf6&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85450939.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bvente%252Csav%26utm_content%3Dfluxbonnealternance%26utm_term%3D85450939"
   },
   {
    "id": "6b188ca22cebe08e43e78ea1",
@@ -16840,6 +16547,54 @@
    ],
    "date": "2026-12-07",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b168b9ef06e1d7814c44612/alternance-commercial-e-dans-une-société-de-création-d-emballage-h-f"
+  },
+  {
+   "id": "6b1c838a252063872989987b",
+   "source": "France Travail",
+   "titre": "Apprenti - Chargé de mission Qualité et Gestion des Risques (H/F)",
+   "entreprise": "ASSOCIATION CHAMPIONNET",
+   "siret": "77569336900123",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "500 à 999 salariés",
+   "taille_min": 500,
+   "naf": "Hébergement social pour enfants en difficultés",
+   "idcc": 413,
+   "convention": "IDCC 413",
+   "filiere": "ingenierie",
+   "theme": "qualite",
+   "rome": [
+    "H1502"
+   ],
+   "ville": "Sallanches",
+   "departement": "74",
+   "region": "84",
+   "lat": 45.944112,
+   "lon": 6.632934,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "6",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 439,
+   "pouvoir_achat_ajuste": 600,
+   "score_attractivite": 32.2,
+   "score_detail": {
+    "prestige": 14.7,
+    "remuneration": 3.5,
+    "missions": 8,
+    "cadre_vie": 6.0
+   },
+   "competences": [
+    "Amélioration continue",
+    "Excel"
+   ],
+   "date": "2026-12-11",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NSJY"
   },
   {
    "id": "6b08baea01bbb0090c4b3ee8",
@@ -17233,58 +16988,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=qWtOCk&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83926511.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83926511"
   },
   {
-   "id": "6b076cfa01bbb0090c4b3de0",
-   "source": "Meteojob",
-   "titre": "Assistant Ressources Humaines (RH) stage 6 mois (H/F)",
-   "entreprise": "Manpower",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Lyon",
-   "departement": "69",
-   "region": "84",
-   "lat": 45.733918,
-   "lon": 4.828239,
-   "bassin": "Lyon",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 6,
-   "niveau": "6",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 478,
-   "pouvoir_achat_ajuste": 561,
-   "score_attractivite": 32.1,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 15,
-    "cadre_vie": 5.6
-   },
-   "competences": [
-    "Gestion de projet",
-    "R&D / Innovation",
-    "Management",
-    "Excel",
-    "SIRH / paie"
-   ],
-   "date": "2026-12-09",
-   "url": "https://www.meteojob.com/jobs/58304483?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
-  },
-  {
    "id": "6b08bb2801bbb0090c4b3f35",
    "source": "ATS_Hellowork",
    "titre": "Alternance - Chargé·e de mission RSE H/F",
@@ -17427,6 +17130,55 @@
    "competences": [],
    "date": "2026-11-12",
    "url": "https://r.holeest.com/redirect?jd_token=wNcEJM&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84395589.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D84395589"
+  },
+  {
+   "id": "6b1c81112520638729899512",
+   "source": "Hellowork",
+   "titre": "Chef d'Équipe - Santé - Contrat Alternance H/F",
+   "entreprise": "SAMSIC FACILITY MANAGEMENT",
+   "siret": "42988470300068",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "50 à 99 salariés",
+   "taille_min": 50,
+   "naf": "Activités des sièges sociaux",
+   "idcc": null,
+   "convention": null,
+   "filiere": "ingenierie",
+   "theme": "qualite",
+   "rome": [
+    "H1302"
+   ],
+   "ville": "Nanterre",
+   "departement": "92",
+   "region": "11",
+   "lat": 48.898095,
+   "lon": 2.202314,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": "3",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 658,
+   "pouvoir_achat_ajuste": 509,
+   "score_attractivite": 32.0,
+   "score_detail": {
+    "prestige": 12.2,
+    "remuneration": 6.7,
+    "missions": 8,
+    "cadre_vie": 5.1
+   },
+   "competences": [
+    "Amélioration continue",
+    "Management"
+   ],
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MweGTk&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86421418.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86421418"
   },
   {
    "id": "6b173b0c2cebe08e43e78a80",
@@ -17871,11 +17623,11 @@
    "id": "6b1b321725206387298991a6",
    "source": "France Travail",
    "titre": "Apprenti(e) Commercial(e) (H/F)",
-   "entreprise": "BOURGOIN FITNESS",
-   "siret": "10199232900025",
+   "entreprise": "",
+   "siret": null,
    "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "Non diffusé",
+   "categorie_methode": "inconnu",
+   "taille": null,
    "taille_min": null,
    "naf": "Activités des centres de culture physique",
    "idcc": null,
@@ -18345,58 +18097,6 @@
    ],
    "date": "2026-11-18",
    "url": "http://app.mytalentplug.com/redirection.aspx?ojid=E6c3f1skJ3tUbQNKPd0FSg=="
-  },
-  {
-   "id": "6ab993818fca5a7f3a3d7507",
-   "source": "Hellowork",
-   "titre": "Chargé de Marketing et Communication en Alternance H/F",
-   "entreprise": "Aventys Electronics",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1711"
-   ],
-   "ville": "Thiverval-Grignon",
-   "departement": "78",
-   "region": "11",
-   "lat": 48.841753,
-   "lon": 1.932293,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "6",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 536,
-   "pouvoir_achat_ajuste": 503,
-   "score_attractivite": 31.5,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 15,
-    "cadre_vie": 5.0
-   },
-   "competences": [
-    "International",
-    "Management",
-    "Négociation / prospection",
-    "Grands comptes / B2B",
-    "Marketing digital"
-   ],
-   "date": "2026-11-26",
-   "url": "https://r.holeest.com/redirect?jd_token=pI8j1W&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83804791.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D83804791"
   },
   {
    "id": "6ae27faaec4f5594ab3fbd3a",
@@ -18986,54 +18686,53 @@
    "url": "https://r.holeest.com/redirect?jd_token=COivIc&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85050512.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D85050512"
   },
   {
-   "id": "6aa870049dceff7dd4b89f94",
+   "id": "6afcdd88ed6b081e27617cea",
    "source": "Hellowork",
-   "titre": "Ingenieur Projet Industrialisation H/F",
-   "entreprise": "CASTEL FRERES",
-   "siret": "48228369400032",
+   "titre": "Alternance Talent Acquisition - Recrutement H/F",
+   "entreprise": "JOHN COCKERILL DEFENSE FRANCE",
+   "siret": "50883768900027",
    "categorie": "ETI / PME",
    "categorie_methode": "nom",
-   "taille": "1 000 à 1 999 salariés",
-   "taille_min": 1000,
-   "naf": "Commerce de gros (commerce interentreprises) de boissons",
-   "idcc": 493,
-   "convention": "IDCC 493",
-   "filiere": "ingenierie",
-   "theme": "rd",
+   "taille": "50 à 99 salariés",
+   "taille_min": 50,
+   "naf": "Réparation d'ouvrages en métaux",
+   "idcc": 714,
+   "convention": "IDCC 714",
+   "filiere": "management",
+   "theme": "rh",
    "rome": [
-    "H1206"
+    "M1502"
    ],
-   "ville": "Beaune",
-   "departement": "21",
-   "region": "27",
-   "lat": 47.025398,
-   "lon": 4.841247,
+   "ville": "Distroff",
+   "departement": "57",
+   "region": "44",
+   "lat": 49.330673,
+   "lon": 6.266811,
    "bassin": null,
    "contrat": [
     "Apprentissage",
     "Professionnalisation"
    ],
    "duree_mois": null,
-   "niveau": "5",
+   "niveau": "6",
    "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 857,
+   "salaire_brut_mensuel": 1039,
    "salaire_source": "minimum légal",
-   "loyer_studio": 396,
-   "pouvoir_achat_ajuste": 461,
+   "loyer_studio": 397,
+   "pouvoir_achat_ajuste": 642,
    "score_attractivite": 31.1,
    "score_detail": {
-    "prestige": 15.5,
-    "remuneration": 0,
-    "missions": 11,
-    "cadre_vie": 4.6
+    "prestige": 12.2,
+    "remuneration": 3.5,
+    "missions": 9,
+    "cadre_vie": 6.4
    },
    "competences": [
-    "Gestion de projet",
-    "Amélioration continue",
-    "Automatisme"
+    "International",
+    "Management"
    ],
-   "date": "2026-12-06",
-   "url": "https://r.holeest.com/redirect?jd_token=L41Iew&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83347275.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D83347275"
+   "date": "2026-11-17",
+   "url": "https://r.holeest.com/redirect?jd_token=Mrvd8y&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85611245.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85611245"
   },
   {
    "id": "6ad93a14715e4cba3924e3a9",
@@ -19522,55 +19221,53 @@
    "url": "https://emploi.batiactu.com/offre-emploi/vinci-construction-alternant-e--gestionnaire-paie-et-sirh-f-h-nanterre-946085.php?utm_source=candidat.francetravail.fr&utm_medium=referral&utm_path=/candidat/rechercheoffres/detail/idBA/946085"
   },
   {
-   "id": "6ae91727cc766074572b4432",
-   "source": "Hellowork",
-   "titre": "Alternant Commercial - Marketing Digital H/F",
-   "entreprise": "Lexia Auto Export",
-   "siret": null,
+   "id": "6af8ebcbed6b081e27617555",
+   "source": "France Travail",
+   "titre": "COMMERCIAL (H/F)",
+   "entreprise": "RIVIERA RAMONAGE SERVICE",
+   "siret": "94535678000011",
    "categorie": "ETI / PME",
    "categorie_methode": "nom",
-   "taille": null,
+   "taille": "Non diffusé",
    "taille_min": null,
-   "naf": null,
+   "naf": "Nettoyage courant des bâtiments",
    "idcc": null,
    "convention": null,
    "filiere": "commerce",
-   "theme": "marketing",
+   "theme": "relation_client",
    "rome": [
-    "M1705"
+    "D1410"
    ],
-   "ville": "Toulouse",
-   "departement": "31",
-   "region": "76",
-   "lat": 43.604082,
-   "lon": 1.433805,
-   "bassin": "Toulouse",
+   "ville": "Cannes",
+   "departement": "06",
+   "region": "93",
+   "lat": 43.560681,
+   "lon": 7.005173,
+   "bassin": "Nice / Sophia-Antipolis",
    "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
+    "Apprentissage"
    ],
-   "duree_mois": 12,
-   "niveau": "6",
+   "duree_mois": null,
+   "niveau": null,
    "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
+   "salaire_brut_mensuel": 1167,
    "salaire_source": "minimum légal",
-   "loyer_studio": 408,
-   "pouvoir_achat_ajuste": 631,
-   "score_attractivite": 30.8,
+   "loyer_studio": 570,
+   "pouvoir_achat_ajuste": 597,
+   "score_attractivite": 30.7,
    "score_detail": {
     "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 13,
-    "cadre_vie": 6.3
+    "remuneration": 6.7,
+    "missions": 10,
+    "cadre_vie": 6.0
    },
    "competences": [
-    "International",
     "R&D / Innovation",
     "Négociation / prospection",
     "Marketing digital"
    ],
-   "date": "2026-12-02",
-   "url": "https://r.holeest.com/redirect?jd_token=COeAEy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85050459.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85050459"
+   "date": "2026-11-14",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216KVDQ"
   },
   {
    "id": "6b173d752cebe08e43e78d65",
@@ -19621,6 +19318,56 @@
    "url": "https://www.jobposting.pro/emploi-2771665-120"
   },
   {
+   "id": "6b1c838a2520638729899884",
+   "source": "France Travail",
+   "titre": "Chargé de développement commercial et RH (H/F)",
+   "entreprise": "Ecclésia RH",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1410"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.859,
+   "lon": 2.347,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 318,
+   "score_attractivite": 30.7,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 12,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "Data / IA",
+    "R&D / Innovation",
+    "Négociation / prospection",
+    "Grands comptes / B2B"
+   ],
+   "date": "2026-12-11",
+   "url": "https://jobs.makesense.org/fr/jobs/ecclesia-rh-charge-de-developpement-commercial-et-rh-GIIm4I5in8TzT8mz3YLS?source=france_travail"
+  },
+  {
    "id": "6ae282a8bfbdb64c1a6a095b",
    "source": "France Travail",
    "titre": "Ingénieur de projet études génie climatique et CVC (H/F)",
@@ -19669,6 +19416,58 @@
    ],
    "date": "2026-10-28",
    "url": "https://annoncesatlas.opco-atlas.fr/jobads/114230?utm_source=pole-emploi&utm_medium=aggregator-free"
+  },
+  {
+   "id": "6ab841f5e1510c104cc3548e",
+   "source": "Hellowork",
+   "titre": "Commercial Auprès des Entreprises H/F",
+   "entreprise": "Ha Consult",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "D1402"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.859,
+   "lon": 2.347,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": null,
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 318,
+   "score_attractivite": 30.7,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 14,
+    "cadre_vie": 2
+   },
+   "competences": [
+    "Data / IA",
+    "CRM",
+    "Négociation / prospection",
+    "Excel",
+    "Reporting / contrôle"
+   ],
+   "date": "2026-11-25",
+   "url": "https://r.holeest.com/redirect?jd_token=pHKNUM&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83759820.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D83759820"
   },
   {
    "id": "6b19de18be906286c1492d6a",
@@ -19819,6 +19618,100 @@
    "url": "https://r.holeest.com/redirect?jd_token=LLPZFz&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86327260.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D86327260"
   },
   {
+   "id": "6b1c02e87350239bcf4591a8",
+   "source": "OPCO EP",
+   "titre": "Délégué commercial / Déléguée commerciale auprès des particuliers",
+   "entreprise": "EQUIPADOM",
+   "siret": "50750572500022",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "6 à 9 salariés",
+   "taille_min": 6,
+   "naf": "Commerce de gros (commerce interentreprises) de produits pharmaceutiques",
+   "idcc": 1982,
+   "convention": "IDCC 1982",
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1403"
+   ],
+   "ville": "Nîmes",
+   "departement": "30",
+   "region": "76",
+   "lat": 43.814652,
+   "lon": 4.356289,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 358,
+   "pouvoir_achat_ajuste": 809,
+   "score_attractivite": 30.7,
+   "score_detail": {
+    "prestige": 9.9,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 8.1
+   },
+   "competences": [
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-11",
+   "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1c02e7b77b45565941fb1b"
+  },
+  {
+   "id": "6b1bfe660e90dac97d6decb1",
+   "source": "OPCO EP",
+   "titre": "Technico-commercial / Technico-commerciale",
+   "entreprise": "EQUIPADOM",
+   "siret": "50750572500022",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "6 à 9 salariés",
+   "taille_min": 6,
+   "naf": "Commerce de gros (commerce interentreprises) de produits pharmaceutiques",
+   "idcc": 1982,
+   "convention": "IDCC 1982",
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "D1407"
+   ],
+   "ville": "Nîmes",
+   "departement": "30",
+   "region": "76",
+   "lat": 43.814652,
+   "lon": 4.356289,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 24,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 358,
+   "pouvoir_achat_ajuste": 809,
+   "score_attractivite": 30.7,
+   "score_detail": {
+    "prestige": 9.9,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 8.1
+   },
+   "competences": [
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-11",
+   "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b1bfe66b77b45565941fb18"
+  },
+  {
    "id": "6b094ddb96ad048e87a3b0e4",
    "source": "offres_emploi_lba",
    "titre": "Commercial / Commerciale auprès des particuliers",
@@ -19864,6 +19757,51 @@
    ],
    "date": "2026-11-27",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b094ddb96ad048e87a3b0e4/commercial-commerciale-auprès-des-particuliers"
+  },
+  {
+   "id": "6b1c83842520638729899742",
+   "source": "France Travail",
+   "titre": "Assistant administratif / Assistante administrative et comptable (H/F)",
+   "entreprise": "CHATEAU DE LA GAUDE",
+   "siret": "82207011600048",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "100 à 199 salariés",
+   "taille_min": 100,
+   "naf": "Hôtels et hébergement similaire",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "finance",
+   "rome": [
+    "M1213"
+   ],
+   "ville": "Aix En Provence - Campagne Aix Nord",
+   "departement": "13",
+   "region": "93",
+   "lat": 43.523408,
+   "lon": 5.43383,
+   "bassin": "Aix-Marseille",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "4",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 477,
+   "pouvoir_achat_ajuste": 690,
+   "score_attractivite": 30.6,
+   "score_detail": {
+    "prestige": 13.0,
+    "remuneration": 6.7,
+    "missions": 4,
+    "cadre_vie": 6.9
+   },
+   "competences": [],
+   "date": "2026-12-11",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NLYL"
   },
   {
    "id": "6b16cc612f2b03e46c9658c8",
@@ -20109,10 +20047,10 @@
    "url": "https://r.holeest.com/redirect?jd_token=HBJy0u&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80450120.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80450120"
   },
   {
-   "id": "6b1b2fab2520638729898f32",
+   "id": "6b1c811125206387298994f8",
    "source": "Hellowork",
-   "titre": "Alternant Marketing B2b & Communication H/F",
-   "entreprise": "SUPRAERO EQUIPEMENT",
+   "titre": "Sales Developement Representative H/F",
+   "entreprise": "Vgama",
    "siret": null,
    "categorie": "ETI / PME",
    "categorie_methode": "nom",
@@ -20122,15 +20060,15 @@
    "idcc": null,
    "convention": null,
    "filiere": "commerce",
-   "theme": "marketing",
+   "theme": "b2b",
    "rome": [
-    "M1711"
+    "M1707"
    ],
-   "ville": "Boulogne-Billancourt",
+   "ville": "Levallois-Perret",
    "departement": "92",
    "region": "11",
-   "lat": 48.836976,
-   "lon": 2.242716,
+   "lat": 48.894215,
+   "lon": 2.286846,
    "bassin": "Paris / Saclay",
    "contrat": [
     "Apprentissage",
@@ -20141,8 +20079,8 @@
    "teletravail": "Présentiel",
    "salaire_brut_mensuel": 1039,
    "salaire_source": "minimum légal",
-   "loyer_studio": 799,
-   "pouvoir_achat_ajuste": 240,
+   "loyer_studio": 808,
+   "pouvoir_achat_ajuste": 231,
    "score_attractivite": 30.5,
    "score_detail": {
     "prestige": 8,
@@ -20151,15 +20089,15 @@
     "cadre_vie": 2
    },
    "competences": [
-    "International",
-    "Data / IA",
+    "Gestion de projet",
+    "Amélioration continue",
     "CRM",
+    "Négociation / prospection",
     "Grands comptes / B2B",
-    "Marketing digital",
     "Excel"
    ],
-   "date": "2026-12-10",
-   "url": "https://r.holeest.com/redirect?jd_token=MbtjQZ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86386264.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D86386264"
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MAIYC0&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86437027.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86437027"
   },
   {
    "id": "6b173d742cebe08e43e78d22",
@@ -20208,6 +20146,54 @@
    ],
    "date": "2026-12-07",
    "url": "https://www.jobposting.pro/emploi-2771567-120"
+  },
+  {
+   "id": "6b1c838c25206387298998fa",
+   "source": "France Travail",
+   "titre": "Assistant(e) ressources humaines - Alternance H/F",
+   "entreprise": "MANAERO",
+   "siret": "81842237000036",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "6 à 9 salariés",
+   "taille_min": 6,
+   "naf": "Activités des agences de travail temporaire",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1501"
+   ],
+   "ville": "Orly",
+   "departement": "94",
+   "region": "11",
+   "lat": 48.742287,
+   "lon": 2.395245,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 586,
+   "pouvoir_achat_ajuste": 581,
+   "score_attractivite": 30.4,
+   "score_detail": {
+    "prestige": 9.9,
+    "remuneration": 6.7,
+    "missions": 8,
+    "cadre_vie": 5.8
+   },
+   "competences": [
+    "R&D / Innovation",
+    "SIRH / paie"
+   ],
+   "date": "2026-12-11",
+   "url": "http://app.mytalentplug.com/description-offre.aspx?ojid=a+e2Qnmg4D2AGcqc/rGajw=="
   },
   {
    "id": "6af3a627cc766074572b807f",
@@ -20739,6 +20725,52 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae05162149b034bd05510be/chargé-d-affaires-technico-commercial-en-martinique"
   },
   {
+   "id": "6b1c810f25206387298994ca",
+   "source": "Hellowork",
+   "titre": "Alternante Ressources Humaines 01 Janvier 2027 H/F",
+   "entreprise": "O2 FRANCE",
+   "siret": "49324665600026",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "20 à 49 salariés",
+   "taille_min": 20,
+   "naf": "Aide à domicile",
+   "idcc": 3127,
+   "convention": "Services à la personne",
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1501"
+   ],
+   "ville": "Rives",
+   "departement": "38",
+   "region": "84",
+   "lat": 45.35391,
+   "lon": 5.501321,
+   "bassin": "Grenoble",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 6,
+   "niveau": "3",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 346,
+   "pouvoir_achat_ajuste": 821,
+   "score_attractivite": 30.2,
+   "score_detail": {
+    "prestige": 11.3,
+    "remuneration": 6.7,
+    "missions": 4,
+    "cadre_vie": 8.2
+   },
+   "competences": [],
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MtjZjL&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86412584.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86412584"
+  },
+  {
    "id": "6aff81bcde83093b496ea6dc",
    "source": "Meteojob",
    "titre": "Chargé du Recrutement (h/f) Stagiaire",
@@ -21127,51 +21159,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6abe8107999d7ac15747b493/office-manager-bras-droit-ops-ia-h-f-x"
   },
   {
-   "id": "6b00d4b5de83093b496eaf05",
-   "source": "France Travail",
-   "titre": "ASSISTANT COMPTABLE (H/F)",
-   "entreprise": "MICROSTORE",
-   "siret": "33117040700034",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "50 à 99 salariés",
-   "taille_min": 50,
-   "naf": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
-   "idcc": 1539,
-   "convention": "IDCC 1539",
-   "filiere": "management",
-   "theme": "finance",
-   "rome": [
-    "M1213"
-   ],
-   "ville": "Montbonnot-Saint-Martin",
-   "departement": "38",
-   "region": "84",
-   "lat": 45.225419,
-   "lon": 5.80876,
-   "bassin": "Grenoble",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 459,
-   "pouvoir_achat_ajuste": 708,
-   "score_attractivite": 30.0,
-   "score_detail": {
-    "prestige": 12.2,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 7.1
-   },
-   "competences": [],
-   "date": "2026-11-19",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QTVF"
-  },
-  {
    "id": "6b0f5260dfc2c41b753ee70c",
    "source": "Hellowork",
    "titre": "Apprenti Assistant de Direction H/F",
@@ -21556,7 +21543,7 @@
     "Data / IA",
     "R&D / Innovation"
    ],
-   "date": "2026-11-09",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=pGWF8k&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F79973831.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bfinance%252Caudit%26utm_content%3Dfluxbonnealternance%26utm_term%3D79973831"
   },
   {
@@ -21954,6 +21941,58 @@
    "url": "https://r.holeest.com/redirect?jd_token=DeVlOs&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85136109.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85136109"
   },
   {
+   "id": "6ab993818fca5a7f3a3d7507",
+   "source": "Hellowork",
+   "titre": "Chargé de Marketing et Communication en Alternance H/F",
+   "entreprise": "Aventys Electronics",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "marketing",
+   "rome": [
+    "M1711"
+   ],
+   "ville": "Thiverval-Grignon",
+   "departement": "78",
+   "region": "11",
+   "lat": 48.841753,
+   "lon": 1.932293,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 12,
+   "niveau": "6",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 536,
+   "pouvoir_achat_ajuste": 503,
+   "score_attractivite": 29.5,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 3.5,
+    "missions": 15,
+    "cadre_vie": 3.0
+   },
+   "competences": [
+    "International",
+    "Management",
+    "Négociation / prospection",
+    "Grands comptes / B2B",
+    "Marketing digital"
+   ],
+   "date": "2026-11-26",
+   "url": "https://r.holeest.com/redirect?jd_token=pI8j1W&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83804791.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D83804791"
+  },
+  {
    "id": "6b1429d5f06e1d7814c3e3e4",
    "source": "offres_emploi_lba",
    "titre": "Assistant / Assistante chef de projet",
@@ -22239,56 +22278,6 @@
    ],
    "date": "2026-12-06",
    "url": "https://r.holeest.com/redirect?jd_token=HbF0gi&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85259860.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85259860"
-  },
-  {
-   "id": "6b0f5264dfc2c41b753ee7da",
-   "source": "Hellowork",
-   "titre": "Alternance - Assistant Marketing H/F",
-   "entreprise": "inmac wstore",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1620"
-   ],
-   "ville": "Roissy-En-France",
-   "departement": "95",
-   "region": "11",
-   "lat": 48.997813,
-   "lon": 2.513436,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": "6",
-   "teletravail": "Hybride",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 555,
-   "pouvoir_achat_ajuste": 484,
-   "score_attractivite": 29.3,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 10,
-    "cadre_vie": 7.8
-   },
-   "competences": [
-    "R&D / Innovation",
-    "Excel",
-    "Reporting / contrôle"
-   ],
-   "date": "2026-12-01",
-   "url": "https://r.holeest.com/redirect?jd_token=JLu272&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86067742.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bmarketing%252Cgraphisme%252Caudiovisuel%252Cpub%26utm_content%3Dfluxbonnealternance%26utm_term%3D86067742"
   },
   {
    "id": "6b10a42a4ff2f5008fffd0a4",
@@ -22772,51 +22761,6 @@
    "url": "https://www.meteojob.com/jobs/58290273?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
-   "id": "6acc9f180dd186a5929034c7",
-   "source": "offres_emploi_lba",
-   "titre": "Alternance – Assistant(e) de Direction & Administration Commerciale (H/F)",
-   "entreprise": "GLAMA INTERNATION CORPORATION FRANCE",
-   "siret": "34071582000031",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Commerce de gros (commerce interentreprises) d'autres biens domestiques",
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "direction",
-   "rome": [
-    "M1604"
-   ],
-   "ville": "Lamanon",
-   "departement": "13",
-   "region": "93",
-   "lat": 43.695693,
-   "lon": 5.094788,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 464,
-   "pouvoir_achat_ajuste": 703,
-   "score_attractivite": 29.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 7.0
-   },
-   "competences": [],
-   "date": "2026-10-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6acc9f180dd186a5929034c7/alternance-assistant-e-de-direction-administration-commerciale-h-f"
-  },
-  {
    "id": "6af3a629cc766074572b80e0",
    "source": "France Travail",
    "titre": "Conseiller(ère) Clientèle en Assurance en Alternance au sein d'une Société de Courtage / REF00 (H/F)",
@@ -23003,8 +22947,107 @@
    "competences": [
     "Gestion de projet"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-11",
    "url": "https://www.meteojob.com/jobs/58146265?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
+  },
+  {
+   "id": "6afb8e98ed6b081e27617974",
+   "source": "France Travail",
+   "titre": "Assistant Comptable en Alternance (F/H)",
+   "entreprise": "",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "inconnu",
+   "taille": null,
+   "taille_min": null,
+   "naf": "Activités comptables",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "finance",
+   "rome": [
+    "M1213"
+   ],
+   "ville": "Ermont",
+   "departement": "95",
+   "region": "11",
+   "lat": 48.989064,
+   "lon": 2.257404,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 554,
+   "pouvoir_achat_ajuste": 613,
+   "score_attractivite": 28.8,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 8,
+    "cadre_vie": 6.1
+   },
+   "competences": [
+    "R&D / Innovation",
+    "SIRH / paie"
+   ],
+   "date": "2026-11-16",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216LXDH"
+  },
+  {
+   "id": "6ae91727cc766074572b4432",
+   "source": "Hellowork",
+   "titre": "Alternant Commercial - Marketing Digital H/F",
+   "entreprise": "Lexia Auto Export",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "marketing",
+   "rome": [
+    "M1705"
+   ],
+   "ville": "Toulouse",
+   "departement": "31",
+   "region": "76",
+   "lat": 43.604082,
+   "lon": 1.433805,
+   "bassin": "Toulouse",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 12,
+   "niveau": "6",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 408,
+   "pouvoir_achat_ajuste": 631,
+   "score_attractivite": 28.8,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 3.5,
+    "missions": 13,
+    "cadre_vie": 4.3
+   },
+   "competences": [
+    "International",
+    "R&D / Innovation",
+    "Négociation / prospection",
+    "Marketing digital"
+   ],
+   "date": "2026-12-02",
+   "url": "https://r.holeest.com/redirect?jd_token=COeAEy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85050459.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85050459"
   },
   {
    "id": "6b08bddf01bbb0090c4b49e6",
@@ -23579,7 +23622,7 @@
    "competences": [
     "R&D / Innovation"
    ],
-   "date": "2026-11-26",
+   "date": "2026-12-10",
    "url": "https://www.meteojob.com/jobs/58347046?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
@@ -24535,6 +24578,54 @@
    "url": "https://www.leboncoin.fr/offres_d_emploi/3172627332.htm"
   },
   {
+   "id": "6b1bb5b20e90dac97d6dce2b",
+   "source": "Direct Emploi",
+   "titre": "Consultant en recrutement H/F",
+   "entreprise": "AQUILA RH",
+   "siret": "80520415300607",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "Non diffusé",
+   "taille_min": null,
+   "naf": "Activités des agences de travail temporaire",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1502"
+   ],
+   "ville": "Crolles",
+   "departement": "38",
+   "region": "84",
+   "lat": 45.283529,
+   "lon": 5.883069,
+   "bassin": "Grenoble",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": null,
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 430,
+   "pouvoir_achat_ajuste": 737,
+   "score_attractivite": 28.1,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 6,
+    "cadre_vie": 7.4
+   },
+   "competences": [
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-11",
+   "url": "https://www.directemploi.com/candidatOffre/57346663?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance"
+  },
+  {
    "id": "6afb8e9fed6b081e27617aea",
    "source": "France Travail",
    "titre": "Assistant(e) Commercial(e) en Optique - BTS MCO en Alternance au sein d'une Entreprise d'Optiq (H/F)",
@@ -25238,7 +25329,7 @@
     "R&D / Innovation",
     "Négociation / prospection"
    ],
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://r.holeest.com/redirect?jd_token=EyNd1G&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85370978.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85370978"
   },
   {
@@ -25531,102 +25622,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae5c5e8bbefc38a6cf03ddd/assistant-e-polyvalent-e-administration-et-coordination-h-f-en-alternance-bts-sam"
   },
   {
-   "id": "6af6ed996f8eb996b74c6d3f",
-   "source": "offres_emploi_lba",
-   "titre": "Assistant / Assistante de gestion en ressources humaines",
-   "entreprise": "ITIC PARIS",
-   "siret": "33874853600046",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": 2691,
-   "convention": "IDCC 2691",
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.857929,
-   "lon": 2.392314,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 28.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "SIRH / paie"
-   ],
-   "date": "2026-11-13",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af6ed996f8eb996b74c6d3f/assistant-assistante-de-gestion-en-ressources-humaines"
-  },
-  {
-   "id": "6af71835c3367d6aa4c1fd62",
-   "source": "offres_emploi_lba",
-   "titre": "Chargé / Chargée marketing digital",
-   "entreprise": "ITIC PARIS",
-   "siret": "33874853600046",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": 2691,
-   "convention": "IDCC 2691",
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1718"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.857929,
-   "lon": 2.392314,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 28.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "Marketing digital"
-   ],
-   "date": "2026-11-13",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af71835c3367d6aa4c1fd62/chargé-chargée-marketing-digital"
-  },
-  {
    "id": "6afb8e9ced6b081e27617a6c",
    "source": "France Travail",
    "titre": "CHARGÉ(E) DE CLIENTÈLE - BTS MCO EN ALTERNANCE - Vente d'accessoires de mise en beauté / REF95 (H/F)",
@@ -25863,6 +25858,54 @@
    "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6acfadb74bc5282510f8a935"
   },
   {
+   "id": "6b1c80812520638729899458",
+   "source": "PASS",
+   "titre": "Chargé/e de conseil juridique et appui aux projets transversaux en matière de politiques sociales et de partenariats DRH – Gendarmerie Nationale",
+   "entreprise": "Ministère de l'Intérieur",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "juridique",
+   "rome": [
+    "M1612"
+   ],
+   "ville": "Issy-Les-Moulineaux",
+   "departement": "92",
+   "region": "11",
+   "lat": 48.823903,
+   "lon": 2.262888,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "7",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 752,
+   "pouvoir_achat_ajuste": 415,
+   "score_attractivite": 27.9,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 9,
+    "cadre_vie": 4.2
+   },
+   "competences": [
+    "Gestion de projet",
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-09",
+   "url": "https://www.pass.fonction-publique.gouv.fr/offre/chargee-de-conseil-juridique-et-appui-aux-projets-transversaux-en-matiere-de-politiques"
+  },
+  {
    "id": "6ae282a7bfbdb64c1a6a094c",
    "source": "France Travail",
    "titre": "ALTERNANT MONITEUR DE SKI ET CHARGÉ MARKETING/COMMUNICATION - H/F",
@@ -26096,53 +26139,6 @@
    ],
    "date": "2026-11-10",
    "url": "https://www.jobposting.pro/emploi-2747280-120"
-  },
-  {
-   "id": "6af79a726c7c8924df53749d",
-   "source": "France Travail",
-   "titre": "Assistant(e) de direction transport (H/F)",
-   "entreprise": "",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "inconnu",
-   "taille": null,
-   "taille_min": null,
-   "naf": "Affrètement et organisation des transports",
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "direction",
-   "rome": [
-    "M1604"
-   ],
-   "ville": "La Possession",
-   "departement": "974",
-   "region": "04",
-   "lat": -20.942136,
-   "lon": 55.359933,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 18,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 464,
-   "pouvoir_achat_ajuste": 703,
-   "score_attractivite": 27.7,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 7.0
-   },
-   "competences": [
-    "Reporting / contrôle"
-   ],
-   "date": "2026-11-13",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216JSLJ"
   },
   {
    "id": "6af3a627cc766074572b808f",
@@ -26431,55 +26427,6 @@
    ],
    "date": "2026-11-30",
    "url": "https://r.holeest.com/redirect?jd_token=JoQDBF&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86006330.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86006330"
-  },
-  {
-   "id": "6b188ca22cebe08e43e78ea8",
-   "source": "Hellowork",
-   "titre": "Alternance - Prévention Santé Sécurité au Travail Sst - HSE H/F",
-   "entreprise": "AFMAÉ",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "ingenierie",
-   "theme": "qualite",
-   "rome": [
-    "H1302"
-   ],
-   "ville": "Bonneuil-En-France",
-   "departement": "95",
-   "region": "11",
-   "lat": 48.970315,
-   "lon": 2.430251,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": "6",
-   "teletravail": "Hybride",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 527,
-   "pouvoir_achat_ajuste": 512,
-   "score_attractivite": 27.6,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 8,
-    "cadre_vie": 8.1
-   },
-   "competences": [
-    "Amélioration continue",
-    "Excel"
-   ],
-   "date": "2026-12-08",
-   "url": "https://r.holeest.com/redirect?jd_token=Lmjj7m&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86278527.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86278527"
   },
   {
    "id": "6aff806cde83093b496ea0a8",
@@ -28016,54 +27963,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/69f9facfcdf4b19e1fc5b9db/commercial-commerciale"
   },
   {
-   "id": "6b0807359d3bbf8c2262ce87",
-   "source": "offres_emploi_lba",
-   "titre": "Sales et Recrutement Tech",
-   "entreprise": "TOP PROFIL",
-   "siret": "93312328300014",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "Non diffusé",
-   "taille_min": null,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1410"
-   ],
-   "ville": "Courbevoie",
-   "departement": "92",
-   "region": "11",
-   "lat": 48.891439,
-   "lon": 2.254452,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 764,
-   "pouvoir_achat_ajuste": 403,
-   "score_attractivite": 26.7,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 8,
-    "cadre_vie": 4.0
-   },
-   "competences": [
-    "Data / IA",
-    "R&D / Innovation"
-   ],
-   "date": "2026-11-26",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0807359d3bbf8c2262ce87/sales-et-recrutement-tech"
-  },
-  {
    "id": "6b04c923de83093b496ec41d",
    "source": "France Travail",
    "titre": "Conseiller(ère) client en téléphonie mobile - BTS MCO en alternance / REF0023 #AGE8741 (H/F)",
@@ -28347,54 +28246,6 @@
    ],
    "date": "2026-12-02",
    "url": "https://www.jobposting.pro/emploi-2768780-180"
-  },
-  {
-   "id": "6b1afc3aed8f9a635550bc62",
-   "source": "Meteojob",
-   "titre": "Assistant(e) ressources humaines - Alternance H/F",
-   "entreprise": "MANAERO",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Orly",
-   "departement": "94",
-   "region": "11",
-   "lat": 48.742287,
-   "lon": 2.395245,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": null,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 586,
-   "pouvoir_achat_ajuste": 581,
-   "score_attractivite": 26.5,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 5.8
-   },
-   "competences": [
-    "SIRH / paie"
-   ],
-   "date": "2026-12-10",
-   "url": "https://www.meteojob.com/jobs/58608244?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
    "id": "6b188fe72cebe08e43e793ce",
@@ -28902,6 +28753,55 @@
    "url": "https://r.holeest.com/redirect?jd_token=HeEZLC&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F77550089.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bdistribution%26utm_content%3Dfluxbonnealternance%26utm_term%3D77550089"
   },
   {
+   "id": "6b1c81122520638729899540",
+   "source": "Hellowork",
+   "titre": "Stagiaire Recruteur H/F",
+   "entreprise": "HOLDING GALAXITY",
+   "siret": "43390264000021",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "10 à 19 salariés",
+   "taille_min": 10,
+   "naf": "Activités des sociétés holding",
+   "idcc": 1486,
+   "convention": "Syntec (bureaux d'études)",
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1502"
+   ],
+   "ville": "Rillieux-La-Pape",
+   "departement": "69",
+   "region": "84",
+   "lat": 45.818387,
+   "lon": 4.892817,
+   "bassin": "Lyon",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": "6",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 432,
+   "pouvoir_achat_ajuste": 607,
+   "score_attractivite": 26.1,
+   "score_detail": {
+    "prestige": 10.5,
+    "remuneration": 3.5,
+    "missions": 8,
+    "cadre_vie": 4.1
+   },
+   "competences": [
+    "R&D / Innovation",
+    "Management"
+   ],
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MBf5n7&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86438248.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86438248"
+  },
+  {
    "id": "6ae2123d149b034bd0565e16",
    "source": "offres_emploi_lba",
    "titre": "Assitant comptable",
@@ -29091,52 +28991,6 @@
    ],
    "date": "2026-12-02",
    "url": "https://r.holeest.com/redirect?jd_token=JYVczJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86095816.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86095816"
-  },
-  {
-   "id": "6afcdd87ed6b081e27617cb2",
-   "source": "Hellowork",
-   "titre": "Technicien Informatique H/F",
-   "entreprise": "3Sdm",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "ingenierie",
-   "theme": "data",
-   "rome": [
-    "M1810"
-   ],
-   "ville": "Miribel",
-   "departement": "01",
-   "region": "84",
-   "lat": 45.83395,
-   "lon": 4.946171,
-   "bassin": "Lyon",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "3",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 437,
-   "pouvoir_achat_ajuste": 730,
-   "score_attractivite": 26.0,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 7.3
-   },
-   "competences": [],
-   "date": "2026-11-17",
-   "url": "https://r.holeest.com/redirect?jd_token=G5gkUe&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85605547.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85605547"
   },
   {
    "id": "6b173e442cebe08e43e78dc9",
@@ -29463,96 +29317,6 @@
    "competences": [],
    "date": "2026-10-19",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad5fd43ca7fc418d3e3a52b/assistant-e-de-gestion-administrative-h-f-en-alternance-bts-sam"
-  },
-  {
-   "id": "6b056663879ca39b3c0d0e46",
-   "source": "offres_emploi_lba",
-   "titre": "Assistant / Assistante marketing",
-   "entreprise": "ITIC PARIS",
-   "siret": "33874853600046",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": 2691,
-   "convention": "IDCC 2691",
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1705"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.857929,
-   "lon": 2.392314,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 26.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 4
-   },
-   "competences": [],
-   "date": "2026-11-24",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b056663879ca39b3c0d0e46/assistant-assistante-marketing"
-  },
-  {
-   "id": "6af5eaa7c3367d6aa4c193d7",
-   "source": "offres_emploi_lba",
-   "titre": "Développeur / Développeuse de sécurité des systèmes d'information",
-   "entreprise": "ITIC PARIS",
-   "siret": "33874853600046",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": 2691,
-   "convention": "IDCC 2691",
-   "filiere": "ingenierie",
-   "theme": "data",
-   "rome": [
-    "M1805"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.857929,
-   "lon": 2.392314,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 6,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 26.0,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 4
-   },
-   "competences": [],
-   "date": "2026-11-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af5eaa7c3367d6aa4c193d7/développeur-développeuse-de-sécurité-des-systèmes-d-information"
   },
   {
    "id": "6acffc6f0bdf06aea2985955",
@@ -31328,6 +31092,53 @@
    "url": "https://r.holeest.com/redirect?jd_token=LMfg9K&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86327425.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86327425"
   },
   {
+   "id": "6b1bcd367350239bcf457b27",
+   "source": "offres_emploi_lba",
+   "titre": "Attaché Commercial",
+   "entreprise": "DERICHEBOURG TECHNOLOGIES",
+   "siret": "50965217800039",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "20 à 49 salariés",
+   "taille_min": 20,
+   "naf": "Activités liées aux systèmes de sécurité",
+   "idcc": 1351,
+   "convention": "IDCC 1351",
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1410"
+   ],
+   "ville": "Creteil",
+   "departement": "94",
+   "region": "11",
+   "lat": 48.785331,
+   "lon": 2.439033,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "6",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 624,
+   "pouvoir_achat_ajuste": 415,
+   "score_attractivite": 25.0,
+   "score_detail": {
+    "prestige": 11.3,
+    "remuneration": 3.5,
+    "missions": 6,
+    "cadre_vie": 4.2
+   },
+   "competences": [
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1bcd367350239bcf457b27/attaché-commercial"
+  },
+  {
    "id": "6afefcf432bf900d7197c94f",
    "source": "offres_emploi_lba",
    "titre": "Assistant / Assistante de gestion d'entreprise",
@@ -31886,52 +31697,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1972430e90dac97d6d2f57/assistant-assistante-de-manager-en-alternance"
   },
   {
-   "id": "6af797976c7c8924df537151",
-   "source": "Hellowork",
-   "titre": "Conseiller Magasin en Alternance H/F",
-   "entreprise": "Biocoop Sannois",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1403"
-   ],
-   "ville": "Sannois",
-   "departement": "95",
-   "region": "11",
-   "lat": 48.973523,
-   "lon": 2.253694,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": null,
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 575,
-   "pouvoir_achat_ajuste": 592,
-   "score_attractivite": 24.6,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 4,
-    "cadre_vie": 5.9
-   },
-   "competences": [],
-   "date": "2026-11-13",
-   "url": "https://r.holeest.com/redirect?jd_token=FhhMDJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85492704.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bvente%252Csav%26utm_content%3Dfluxbonnealternance%26utm_term%3D85492704"
-  },
-  {
    "id": "6ae22b09149b034bd056747d",
    "source": "offres_emploi_lba",
    "titre": "Assistant(e)et administratif(ve) et commercial(e) H/F - en alternance BTS SAM",
@@ -31975,6 +31740,57 @@
    "competences": [],
    "date": "2026-10-28",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae22b09149b034bd056747d/assistant-e-et-administratif-ve-et-commercial-e-h-f-en-alternance-bts-sam"
+  },
+  {
+   "id": "6b1c811125206387298994e5",
+   "source": "Hellowork",
+   "titre": "Assistant Recrutement - Alternance H/F",
+   "entreprise": "ALTIDOM",
+   "siret": "51088421600043",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "10 à 19 salariés",
+   "taille_min": 10,
+   "naf": "Activités des sièges sociaux",
+   "idcc": 3127,
+   "convention": "Services à la personne",
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1502"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.859,
+   "lon": 2.347,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": "5",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 8,
+   "score_attractivite": 24.5,
+   "score_detail": {
+    "prestige": 10.5,
+    "remuneration": 0,
+    "missions": 12,
+    "cadre_vie": 2
+   },
+   "competences": [
+    "Amélioration continue",
+    "Management",
+    "Négociation / prospection",
+    "Excel"
+   ],
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MBf9Sk&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86438334.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86438334"
   },
   {
    "id": "6b041c19f84716b7a1ff936c",
@@ -32120,53 +31936,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6aea02f873033f5541cf1129/alternant-e-accueil-vente-et-communication-studio-pilates"
   },
   {
-   "id": "6accd2693273869c82867ba5",
-   "source": "offres_emploi_lba",
-   "titre": "Chargé / Chargée marketing digital",
-   "entreprise": "SIH SOLUTIONS",
-   "siret": "84070857200028",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "1 ou 2 salariés",
-   "taille_min": 1,
-   "naf": "Édition de revues et périodiques",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "marketing",
-   "rome": [
-    "M1718"
-   ],
-   "ville": "Avignon",
-   "departement": "84",
-   "region": "93",
-   "lat": 43.952639,
-   "lon": 4.827366,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "6",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 367,
-   "pouvoir_achat_ajuste": 672,
-   "score_attractivite": 24.2,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 6,
-    "cadre_vie": 6.7
-   },
-   "competences": [
-    "Marketing digital"
-   ],
-   "date": "2026-10-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6accd2693273869c82867ba5/chargé-chargée-marketing-digital"
-  },
-  {
    "id": "6b19de19be906286c1492da2",
    "source": "Hellowork",
    "titre": "Conseiller Commercial en Alternance H/F",
@@ -32263,6 +32032,52 @@
    ],
    "date": "2026-12-07",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b169a73f06e1d7814c44eba/alternance-bac-2-manager-d-établissement-marchand-carrefour-city-saint-nazaire"
+  },
+  {
+   "id": "6afcdd87ed6b081e27617cb2",
+   "source": "Hellowork",
+   "titre": "Technicien Informatique H/F",
+   "entreprise": "3Sdm",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "ingenierie",
+   "theme": "data",
+   "rome": [
+    "M1810"
+   ],
+   "ville": "Miribel",
+   "departement": "01",
+   "region": "84",
+   "lat": 45.83395,
+   "lon": 4.946171,
+   "bassin": "Lyon",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 12,
+   "niveau": "3",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 437,
+   "pouvoir_achat_ajuste": 730,
+   "score_attractivite": 24.0,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 4,
+    "cadre_vie": 5.3
+   },
+   "competences": [],
+   "date": "2026-11-17",
+   "url": "https://r.holeest.com/redirect?jd_token=G5gkUe&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85605547.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85605547"
   },
   {
    "id": "6ae4d150bbefc38a6ceffeb4",
@@ -32977,7 +32792,7 @@
    "competences": [
     "R&D / Innovation"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-11",
    "url": "https://www.meteojob.com/jobs/58156548?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
@@ -33591,52 +33406,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ab5516e6f4b8c242216b2ad/assistant-assistante-de-gestion-du-personnel"
   },
   {
-   "id": "6b18fdde7350239bcf449911",
-   "source": "offres_emploi_lba",
-   "titre": "Assistant administratif / Assistante administrative et comptable",
-   "entreprise": "AGREC-DAGUINOT",
-   "siret": "95820152700024",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "6 à 9 salariés",
-   "taille_min": 6,
-   "naf": "Mécanique industrielle",
-   "idcc": 54,
-   "convention": "IDCC 54",
-   "filiere": "management",
-   "theme": "finance",
-   "rome": [
-    "M1213"
-   ],
-   "ville": "Gretz Armainvilliers",
-   "departement": "77",
-   "region": "11",
-   "lat": 48.735794,
-   "lon": 2.731629,
-   "bassin": null,
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "6",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 492,
-   "pouvoir_achat_ajuste": 547,
-   "score_attractivite": 22.9,
-   "score_detail": {
-    "prestige": 9.9,
-    "remuneration": 3.5,
-    "missions": 4,
-    "cadre_vie": 5.5
-   },
-   "competences": [],
-   "date": "2026-12-09",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b18fdde7350239bcf449911/assistant-administratif-assistante-administrative-et-comptable"
-  },
-  {
    "id": "6b191f750e90dac97d6d047a",
    "source": "offres_emploi_lba",
    "titre": "Assistant / Assistante de gestion commerciale",
@@ -33867,6 +33636,52 @@
    ],
    "date": "2026-12-01",
    "url": "https://www.meteojob.com/jobs/58415597?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
+  },
+  {
+   "id": "6af797976c7c8924df537151",
+   "source": "Hellowork",
+   "titre": "Conseiller Magasin en Alternance H/F",
+   "entreprise": "Biocoop Sannois",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1403"
+   ],
+   "ville": "Sannois",
+   "departement": "95",
+   "region": "11",
+   "lat": 48.973523,
+   "lon": 2.253694,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": null,
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 1167,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 575,
+   "pouvoir_achat_ajuste": 592,
+   "score_attractivite": 22.6,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 6.7,
+    "missions": 4,
+    "cadre_vie": 3.9
+   },
+   "competences": [],
+   "date": "2026-11-13",
+   "url": "https://r.holeest.com/redirect?jd_token=FhhMDJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85492704.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bvente%252Csav%26utm_content%3Dfluxbonnealternance%26utm_term%3D85492704"
   },
   {
    "id": "6b168ef72f2b03e46c96335c",
@@ -34481,53 +34296,6 @@
    "url": "https://r.holeest.com/redirect?jd_token=HcUkot&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82519122.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D82519122"
   },
   {
-   "id": "6ac38104e4c7a56b6a26f440",
-   "source": "offres_emploi_lba",
-   "titre": "Alternance - Prospecteur(rice) B to C vente de système de chauffages - H/F",
-   "entreprise": "NOMAD FORMATION",
-   "siret": "52405061400022",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Commerce de détail d'autres équipements du foyer",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1410"
-   ],
-   "ville": "Nord",
-   "departement": "59",
-   "region": "32",
-   "lat": 50.549951,
-   "lon": 3.042045,
-   "bassin": "Lille",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 18,
-   "niveau": "5",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 857,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 406,
-   "pouvoir_achat_ajuste": 451,
-   "score_attractivite": 21.8,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 0,
-    "missions": 6,
-    "cadre_vie": 4.5
-   },
-   "competences": [
-    "Négociation / prospection"
-   ],
-   "date": "2026-10-05",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ac38104e4c7a56b6a26f440/alternance-prospecteur-rice-b-to-c-vente-de-système-de-chauffages-h-f"
-  },
-  {
    "id": "6aa81deb1734e71a67c77da9",
    "source": "offres_emploi_lba",
    "titre": "Secrétaire de direction",
@@ -34571,6 +34339,53 @@
    "competences": [],
    "date": "2026-09-14",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6aa81deb1734e71a67c77da9/secrétaire-de-direction"
+  },
+  {
+   "id": "6b1bdd8d7350239bcf4582f7",
+   "source": "Educonnectup",
+   "titre": "Business Developer (H/F)",
+   "entreprise": "EDUCONNECTUP",
+   "siret": "94112775500010",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "Non diffusé",
+   "taille_min": null,
+   "naf": "Edition de logiciels applicatifs",
+   "idcc": 1486,
+   "convention": "Syntec (bureaux d'études)",
+   "filiere": "commerce",
+   "theme": "b2b",
+   "rome": [
+    "M1707"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.869742,
+   "lon": 2.339379,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "6",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 1039,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 190,
+   "score_attractivite": 21.5,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 3.5,
+    "missions": 6,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "Négociation / prospection"
+   ],
+   "date": "2026-12-11",
+   "url": "https://ecup.io/offers/c8BhtqFB/?utm_source=labonnealternance&utm_medium=partner"
   },
   {
    "id": "6b19de1abe906286c1492dcd",
@@ -35328,52 +35143,51 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b10495a688bf5201cbe602a/office-manager"
   },
   {
-   "id": "6acca7f40dd186a592903d7a",
+   "id": "6b1badda0e90dac97d6dca3f",
    "source": "offres_emploi_lba",
-   "titre": "Assistant / Assistante de gestion commerciale",
-   "entreprise": "EURL NYMPHEAS",
-   "siret": "98317901100017",
+   "titre": "Assistant / Assistante de manager",
+   "entreprise": "AUREIS FORMATION",
+   "siret": "53208806900010",
    "categorie": "ETI / PME",
    "categorie_methode": "nom",
-   "taille": "Non diffusé",
-   "taille_min": null,
-   "naf": "Vente à distance sur catalogue général",
+   "taille": "20 à 49 salariés",
+   "taille_min": 20,
+   "naf": "Activités de pré-presse",
    "idcc": null,
    "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
+   "filiere": "management",
+   "theme": "direction",
    "rome": [
-    "D1401"
+    "M1604"
    ],
-   "ville": "Langon",
-   "departement": "33",
-   "region": "75",
-   "lat": 44.535678,
-   "lon": -0.25639,
-   "bassin": null,
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 49.02783,
+   "lon": 2.193694,
+   "bassin": "Paris / Saclay",
    "contrat": [
     "Apprentissage"
    ],
-   "duree_mois": 12,
+   "duree_mois": 24,
    "niveau": "5",
    "teletravail": "Non précisé",
    "salaire_brut_mensuel": 857,
    "salaire_source": "minimum légal",
-   "loyer_studio": 337,
-   "pouvoir_achat_ajuste": 520,
-   "score_attractivite": 21.2,
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 8,
+   "score_attractivite": 21.3,
    "score_detail": {
-    "prestige": 8,
+    "prestige": 11.3,
     "remuneration": 0,
-    "missions": 8,
-    "cadre_vie": 5.2
+    "missions": 6,
+    "cadre_vie": 4
    },
    "competences": [
-    "Management",
-    "Marketing digital"
+    "Management"
    ],
-   "date": "2026-10-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6acca7f40dd186a592903d7a/assistant-assistante-de-gestion-commerciale"
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1badda0e90dac97d6dca3f/assistant-assistante-de-manager"
   },
   {
    "id": "6ae673122acc1f901473a22e",
@@ -37226,54 +37040,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad8d5d7015c28a3471df6ce/responsable-rayon-bts-mco"
   },
   {
-   "id": "6ad04573f88e9012726f64f9",
-   "source": "Jobposting",
-   "titre": "Chargé(e) de recrutement H/F en alternance",
-   "entreprise": "LTD EXPERT",
-   "siret": "78882645100031",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "Non diffusé",
-   "taille_min": null,
-   "naf": "Activités des agences de travail temporaire",
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1502"
-   ],
-   "ville": "Nice",
-   "departement": "06",
-   "region": "93",
-   "lat": 43.71273,
-   "lon": 7.25092,
-   "bassin": "Nice / Sophia-Antipolis",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "6",
-   "teletravail": "Présentiel",
-   "salaire_brut_mensuel": 1039,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 569,
-   "pouvoir_achat_ajuste": 470,
-   "score_attractivite": 20.2,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 3.5,
-    "missions": 6,
-    "cadre_vie": 2.7
-   },
-   "competences": [
-    "Marketing digital"
-   ],
-   "date": "2026-10-15",
-   "url": "https://www.jobposting.pro/emploi-2723204-180"
-  },
-  {
    "id": "6a4534cdb367457d7a294e26",
    "source": "offres_emploi_lba",
    "titre": "Assistant / Assistante de direction commerciale",
@@ -37364,56 +37130,7 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af489a77e03d84ce3afa90f/assistant-assistante-à-la-direction-marketing"
   },
   {
-   "id": "6aff806ede83093b496ea106",
-   "source": "Hellowork",
-   "titre": "Alternant Assistant Administratif et Comptable H/F",
-   "entreprise": "Modernclim",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "finance",
-   "rome": [
-    "M1213"
-   ],
-   "ville": "Chennevières-Sur-Marne",
-   "departement": "94",
-   "region": "11",
-   "lat": 48.794898,
-   "lon": 2.541501,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 24,
-   "niveau": "5",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 857,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 552,
-   "pouvoir_achat_ajuste": 305,
-   "score_attractivite": 20,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 0,
-    "missions": 8,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "R&D / Innovation",
-    "Excel"
-   ],
-   "date": "2026-11-19",
-   "url": "https://r.holeest.com/redirect?jd_token=Gw99Op&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85691513.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Badministratif%252Cdirection%26utm_content%3Dfluxbonnealternance%26utm_term%3D85691513"
-  },
-  {
-   "id": "6b1346ad2cebe08e43e77f84",
+   "id": "6b1c810e252063872989949e",
    "source": "Hellowork",
    "titre": "Business Developer Chargé de Développement Commercial - Alternance H/F",
    "entreprise": "APTENIA",
@@ -37459,8 +37176,8 @@
     "Négociation / prospection",
     "Excel"
    ],
-   "date": "2026-12-04",
-   "url": "https://r.holeest.com/redirect?jd_token=KxKvRT&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86166632.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86166632"
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MuExp1&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86417833.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86417833"
   },
   {
    "id": "6b188fe72cebe08e43e793cd",
@@ -37900,6 +37617,54 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a3ba3d0aaf462df6218cc8f/conseiller-commercial-conseillère-commerciale-auprès-d-une-clientèle-d-entreprises"
   },
   {
+   "id": "6b1badc87350239bcf456b3f",
+   "source": "offres_emploi_lba",
+   "titre": "Chargé / Chargée de recrutement et mobilité professionnelle",
+   "entreprise": "CATHERINE LAHEYNE",
+   "siret": "40023280700034",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "0 salarié",
+   "taille_min": 0,
+   "naf": "Autres activités de soutien aux entreprises n.c.a.",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1502"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.891209,
+   "lon": 2.341928,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "5",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 8,
+   "score_attractivite": 20,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 0,
+    "missions": 8,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "R&D / Innovation",
+    "Marketing digital"
+   ],
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1badc87350239bcf456b3f/chargé-chargée-de-recrutement-et-mobilité-professionnelle"
+  },
+  {
    "id": "6a4e3d77a8013626d33129d5",
    "source": "offres_emploi_lba",
    "titre": "Adjoint / Adjointe responsable de magasin de détail",
@@ -38086,53 +37851,6 @@
    ],
    "date": "2026-11-11",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af486d27e03d84ce3afa7d6/commercial-commerciale-en-services-auprès-des-entreprises"
-  },
-  {
-   "id": "6acc945e0dd186a592902b5b",
-   "source": "offres_emploi_lba",
-   "titre": "Assistant(te) de Direction",
-   "entreprise": "SPS TECHNOLOGY",
-   "siret": "80887968800022",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "6 à 9 salariés",
-   "taille_min": 6,
-   "naf": "Conseil en systèmes et logiciels informatiques",
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "direction",
-   "rome": [
-    "M1604"
-   ],
-   "ville": "Marseille",
-   "departement": "13",
-   "region": "93",
-   "lat": 43.265316,
-   "lon": 5.384959,
-   "bassin": "Aix-Marseille",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 24,
-   "niveau": "5",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 857,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 465,
-   "pouvoir_achat_ajuste": 392,
-   "score_attractivite": 19.9,
-   "score_detail": {
-    "prestige": 9.9,
-    "remuneration": 0,
-    "missions": 6,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "Excel"
-   ],
-   "date": "2026-10-12",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6acc945e0dd186a592902b5b/assistant-te-de-direction"
   },
   {
    "id": "6af487d47e03d84ce3afa852",
@@ -39393,53 +39111,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad5fb601f0749091ffaed0f/assistant-e-administratif-ve-h-f-en-alternance-bts-sam"
   },
   {
-   "id": "6ad0ec5cda1d354d04f4e3df",
-   "source": "offres_emploi_lba",
-   "titre": "Assistant des Ressources Humaines en Alternance à Nantes (H/F)",
-   "entreprise": "ALTERNEO",
-   "siret": "10096041800018",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "Non diffusé",
-   "taille_min": null,
-   "naf": "Activités des agences de placement de main-d'œuvre",
-   "idcc": null,
-   "convention": null,
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1501"
-   ],
-   "ville": "Sussargues",
-   "departement": "34",
-   "region": "76",
-   "lat": 43.709487,
-   "lon": 4.003882,
-   "bassin": "Montpellier",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "5",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 857,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 376,
-   "pouvoir_achat_ajuste": 481,
-   "score_attractivite": 18.8,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 0,
-    "missions": 6,
-    "cadre_vie": 4.8
-   },
-   "competences": [
-    "SIRH / paie"
-   ],
-   "date": "2026-10-15",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad0ec5cda1d354d04f4e3df/assistant-des-ressources-humaines-en-alternance-à-nantes-h-f"
-  },
-  {
    "id": "6af5d9dd6f8eb996b74c11b0",
    "source": "offres_emploi_lba",
    "titre": "Offre d'alternance Titre Professionnel – Assistant(e) Ressources Humaines à PARIS (H/F)",
@@ -39674,6 +39345,54 @@
    ],
    "date": "2026-12-07",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b16adc9f06e1d7814c4580b/commercial-en-alternance-h-f"
+  },
+  {
+   "id": "6b1c8112252063872989954f",
+   "source": "Hellowork",
+   "titre": "Stagiaire RH Recrutement H/F",
+   "entreprise": "VERSATEAM",
+   "siret": "82775656000021",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "10 à 19 salariés",
+   "taille_min": 10,
+   "naf": "Activités des sociétés holding",
+   "idcc": 1486,
+   "convention": "Syntec (bureaux d'études)",
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1501"
+   ],
+   "ville": "Montpellier",
+   "departement": "34",
+   "region": "76",
+   "lat": 43.610476,
+   "lon": 3.87048,
+   "bassin": "Montpellier",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": "5",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 448,
+   "pouvoir_achat_ajuste": 409,
+   "score_attractivite": 18.6,
+   "score_detail": {
+    "prestige": 10.5,
+    "remuneration": 0,
+    "missions": 6,
+    "cadre_vie": 2.1
+   },
+   "competences": [
+    "R&D / Innovation"
+   ],
+   "date": "2026-12-11",
+   "url": "https://r.holeest.com/redirect?jd_token=MzwOTA&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86431221.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86431221"
   },
   {
    "id": "6b173b0e2cebe08e43e78ac2",
@@ -40229,6 +39948,55 @@
    ],
    "date": "2026-11-22",
    "url": "https://r.holeest.com/redirect?jd_token=HeI8Ix&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F71678995.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D71678995"
+  },
+  {
+   "id": "6aff806ede83093b496ea106",
+   "source": "Hellowork",
+   "titre": "Alternant Assistant Administratif et Comptable H/F",
+   "entreprise": "Modernclim",
+   "siret": null,
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": null,
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "finance",
+   "rome": [
+    "M1213"
+   ],
+   "ville": "Chennevières-Sur-Marne",
+   "departement": "94",
+   "region": "11",
+   "lat": 48.794898,
+   "lon": 2.541501,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": 24,
+   "niveau": "5",
+   "teletravail": "Présentiel",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 552,
+   "pouvoir_achat_ajuste": 305,
+   "score_attractivite": 18,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 0,
+    "missions": 8,
+    "cadre_vie": 2
+   },
+   "competences": [
+    "R&D / Innovation",
+    "Excel"
+   ],
+   "date": "2026-11-19",
+   "url": "https://r.holeest.com/redirect?jd_token=Gw99Op&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85691513.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Badministratif%252Cdirection%26utm_content%3Dfluxbonnealternance%26utm_term%3D85691513"
   },
   {
    "id": "6add2a932acc1f901467d128",
@@ -40843,6 +40611,53 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1840ee7350239bcf4479be/assistant-assistante-emploi-formation"
   },
   {
+   "id": "6b1bae337350239bcf456b69",
+   "source": "offres_emploi_lba",
+   "titre": "Assistant / Assistante de gestion du personnel",
+   "entreprise": "AUREIS FORMATION",
+   "siret": "53208806900010",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "Non diffusé",
+   "taille_min": null,
+   "naf": "Vente à distance sur catalogue spécialisé",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1501"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.869893,
+   "lon": 2.30194,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "5",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 8,
+   "score_attractivite": 18,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 0,
+    "missions": 6,
+    "cadre_vie": 4
+   },
+   "competences": [
+    "SIRH / paie"
+   ],
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1bae337350239bcf456b69/assistant-assistante-de-gestion-du-personnel"
+  },
+  {
    "id": "6ad5ff98ca7fc418d3e3a7b2",
    "source": "offres_emploi_lba",
    "titre": "Assistant(e) manager gestion administratif(ve) H/F - en Alternance BTS SAM",
@@ -41120,6 +40935,51 @@
    "competences": [],
    "date": "2026-11-11",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af48e85a22168ab1670deb2/assistant-assistante-de-gestion-commerciale"
+  },
+  {
+   "id": "6b1c11dc7350239bcf4597d2",
+   "source": "offres_emploi_lba",
+   "titre": "Assistant / Assistante de direction commerciale",
+   "entreprise": "PRO SIGMA",
+   "siret": "40157348000027",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "6 à 9 salariés",
+   "taille_min": 6,
+   "naf": "Activités des agences de publicité",
+   "idcc": 86,
+   "convention": "IDCC 86",
+   "filiere": "commerce",
+   "theme": "relation_client",
+   "rome": [
+    "D1401"
+   ],
+   "ville": "Viroflay",
+   "departement": "78",
+   "region": "11",
+   "lat": 48.799483,
+   "lon": 2.172447,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 12,
+   "niveau": "5",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 650,
+   "pouvoir_achat_ajuste": 207,
+   "score_attractivite": 17.9,
+   "score_detail": {
+    "prestige": 9.9,
+    "remuneration": 0,
+    "missions": 4,
+    "cadre_vie": 4
+   },
+   "competences": [],
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1c11dc7350239bcf4597d2/assistant-assistante-de-direction-commerciale"
   },
   {
    "id": "6b1346ad2cebe08e43e77f72",
@@ -42679,6 +42539,51 @@
    "competences": [],
    "date": "2026-11-26",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0801009d3bbf8c2262c9b9/assistant-assistante-de-direction-bilingue"
+  },
+  {
+   "id": "6b1bad760e90dac97d6dca23",
+   "source": "offres_emploi_lba",
+   "titre": "Secrétaire de direction bilingue",
+   "entreprise": "AUREIS FORMATION",
+   "siret": "53208806900010",
+   "categorie": "ETI / PME",
+   "categorie_methode": "nom",
+   "taille": "1 ou 2 salariés",
+   "taille_min": 1,
+   "naf": "Transports de voyageurs par taxis",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "direction",
+   "rome": [
+    "M1604"
+   ],
+   "ville": "Paris",
+   "departement": "75",
+   "region": "11",
+   "lat": 48.745379,
+   "lon": 2.403309,
+   "bassin": "Paris / Saclay",
+   "contrat": [
+    "Apprentissage"
+   ],
+   "duree_mois": 24,
+   "niveau": "5",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 849,
+   "pouvoir_achat_ajuste": 8,
+   "score_attractivite": 16,
+   "score_detail": {
+    "prestige": 8,
+    "remuneration": 0,
+    "missions": 4,
+    "cadre_vie": 4
+   },
+   "competences": [],
+   "date": "2026-12-11",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1bad760e90dac97d6dca23/secrétaire-de-direction-bilingue"
   },
   {
    "id": "6af46de27e03d84ce3af98c3",
