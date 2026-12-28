@@ -1,8 +1,8 @@
 {
  "meta": {
-  "mise_a_jour": "2026-12-27",
-  "date_export": "2026-12-27",
-  "nb_offres_export": 6859,
+  "mise_a_jour": "2026-12-28",
+  "date_export": "2026-12-28",
+  "nb_offres_export": 6844,
   "source": "La bonne alternance (offres collectées par La bonne alternance, France Travail et leurs partenaires)",
   "filieres": [
    {
@@ -6527,54 +6527,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0dad4933f25cc5664cce66/attaché-attachée-de-direction"
   },
   {
-   "id": "6ae282a8bfbdb64c1a6a0968",
-   "source": "France Travail",
-   "titre": "Assistant administratif et commercial (H/F)",
-   "entreprise": "VRACS DE L'ESTUAIRE",
-   "siret": "51381260200029",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "20 à 49 salariés",
-   "taille_min": 20,
-   "naf": "Fabrication de ciment",
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "relation_client",
-   "rome": [
-    "D1401"
-   ],
-   "ville": "Oudalle",
-   "departement": "76",
-   "region": "28",
-   "lat": 49.501488,
-   "lon": 0.286462,
-   "bassin": "Le Havre / Rouen",
-   "contrat": [
-    "Apprentissage"
-   ],
-   "duree_mois": 12,
-   "niveau": "4",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 347,
-   "pouvoir_achat_ajuste": 820,
-   "score_attractivite": 34.2,
-   "score_detail": {
-    "prestige": 11.3,
-    "remuneration": 6.7,
-    "missions": 8,
-    "cadre_vie": 8.2
-   },
-   "competences": [
-    "Amélioration continue",
-    "Reporting / contrôle"
-   ],
-   "date": "2026-10-27",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/215SPWD"
-  },
-  {
    "id": "6907e2e1d95667b5d025ef8b",
    "source": "Meteojob",
    "titre": "Chargé(e) de Mission Commerce/Marketing (Nantes, 44)",
@@ -8279,6 +8231,55 @@
    "url": "https://www.jobposting.pro/emploi-2777745-120"
   },
   {
+   "id": "6b0f5215dfc2c41b753ee61e",
+   "source": "EDF",
+   "titre": "ALTERNANCE : BTS AMRH F/H",
+   "entreprise": "EDF",
+   "siret": null,
+   "categorie": "Grand Groupe",
+   "categorie_methode": "nom",
+   "taille": null,
+   "taille_min": null,
+   "naf": "Production d'électricité",
+   "idcc": null,
+   "convention": null,
+   "filiere": "management",
+   "theme": "rh",
+   "rome": [
+    "M1510"
+   ],
+   "ville": "Saint-Vulbas",
+   "departement": "01",
+   "region": "84",
+   "lat": 45.831355,
+   "lon": 5.273681,
+   "bassin": null,
+   "contrat": [
+    "Apprentissage",
+    "Professionnalisation"
+   ],
+   "duree_mois": null,
+   "niveau": "5",
+   "teletravail": "Non précisé",
+   "salaire_brut_mensuel": 857,
+   "salaire_source": "minimum légal",
+   "loyer_studio": 348,
+   "pouvoir_achat_ajuste": 509,
+   "score_attractivite": 32.1,
+   "score_detail": {
+    "prestige": 18,
+    "remuneration": 0,
+    "missions": 9,
+    "cadre_vie": 5.1
+   },
+   "competences": [
+    "International",
+    "Management"
+   ],
+   "date": "2026-11-18",
+   "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-187394?idOrigine=502"
+  },
+  {
    "id": "6b0f5215dfc2c41b753ee630",
    "source": "EDF",
    "titre": "ALTERNANCE : BTS AMRH",
@@ -9529,7 +9530,7 @@
     "R&D / Innovation",
     "Négociation / prospection"
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-27",
    "url": "https://www.meteojob.com/jobs/58489595?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
@@ -10598,56 +10599,6 @@
    "url": "https://nostalentsnosemplois.auvergnerhonealpes.fr/jobads/16954281?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
-   "id": "6b0a1043dfc2c41b753ed744",
-   "source": "Meteojob",
-   "titre": "Stagiaire Offre et Category Management MDD Europe Fruit",
-   "entreprise": "Andros",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "commerce",
-   "theme": "distribution",
-   "rome": [
-    "D1502"
-   ],
-   "ville": "Paris",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.8592,
-   "lon": 2.3417,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": null,
-   "niveau": "7",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 29.7,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 11,
-    "cadre_vie": 4
-   },
-   "competences": [
-    "International",
-    "R&D / Innovation",
-    "Management"
-   ],
-   "date": "2026-12-25",
-   "url": "https://www.meteojob.com/jobs/58359446?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
-  },
-  {
    "id": "6b246ca74a20adeb85490605",
    "source": "France Travail",
    "titre": "Gestionnaire de paie/administration du personnel APPRENTI (H/F)",
@@ -11170,7 +11121,7 @@
    "competences": [
     "R&D / Innovation"
    ],
-   "date": "2026-12-24",
+   "date": "2026-12-26",
    "url": "https://www.meteojob.com/jobs/58384317?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
@@ -12172,54 +12123,6 @@
    ],
    "date": "2026-12-22",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b2a54d4ec80293a23cca012/commercial-commerciale"
-  },
-  {
-   "id": "6b0a1042dfc2c41b753ed6f0",
-   "source": "Meteojob",
-   "titre": "Technicien qualité INSPECTEUR Qualité CQPM (H/F)",
-   "entreprise": "Manpower",
-   "siret": null,
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": null,
-   "taille_min": null,
-   "naf": null,
-   "idcc": null,
-   "convention": null,
-   "filiere": "ingenierie",
-   "theme": "qualite",
-   "rome": [
-    "H1528"
-   ],
-   "ville": "Colomiers",
-   "departement": "31",
-   "region": "76",
-   "lat": 43.609804,
-   "lon": 1.32962,
-   "bassin": "Toulouse",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 6,
-   "niveau": "4",
-   "teletravail": "Non précisé",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 380,
-   "pouvoir_achat_ajuste": 787,
-   "score_attractivite": 28.6,
-   "score_detail": {
-    "prestige": 8,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 7.9
-   },
-   "competences": [
-    "R&D / Innovation"
-   ],
-   "date": "2026-12-25",
-   "url": "https://www.meteojob.com/jobs/58347046?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
    "id": "6b173d742cebe08e43e78d49",
@@ -16073,54 +15976,6 @@
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b169c17f06e1d7814c44f97/alternance-bac-2-manager-d-établissement-marchand-vigus-b"
   },
   {
-   "id": "6ae38d63149b034bd0574e85",
-   "source": "Jobposting",
-   "titre": "ALTERNANT CHARGE DE RECRUTEMENT H/F",
-   "entreprise": "N.G.I. CONSULTING",
-   "siret": "81999372600028",
-   "categorie": "ETI / PME",
-   "categorie_methode": "nom",
-   "taille": "10 à 19 salariés",
-   "taille_min": 10,
-   "naf": "Activités des agences de travail temporaire",
-   "idcc": 2378,
-   "convention": "IDCC 2378",
-   "filiere": "management",
-   "theme": "rh",
-   "rome": [
-    "M1502"
-   ],
-   "ville": "Paris 11E Arrondissement",
-   "departement": "75",
-   "region": "11",
-   "lat": 48.860162,
-   "lon": 2.381844,
-   "bassin": "Paris / Saclay",
-   "contrat": [
-    "Apprentissage",
-    "Professionnalisation"
-   ],
-   "duree_mois": 12,
-   "niveau": "7",
-   "teletravail": "Présentiel",
-   "salaire_brut_mensuel": 1167,
-   "salaire_source": "minimum légal",
-   "loyer_studio": 849,
-   "pouvoir_achat_ajuste": 318,
-   "score_attractivite": 25.2,
-   "score_detail": {
-    "prestige": 10.5,
-    "remuneration": 6.7,
-    "missions": 6,
-    "cadre_vie": 2
-   },
-   "competences": [
-    "Excel"
-   ],
-   "date": "2026-10-29",
-   "url": "https://www.jobposting.pro/emploi-2738147-180"
-  },
-  {
    "id": "6a674529e5fa1b20ee20758b",
    "source": "offres_emploi_lba",
    "titre": "Adjoint / Adjointe au chef de rayon produits alimentaires",
@@ -17900,7 +17755,7 @@
     "cadre_vie": 5.9
    },
    "competences": [],
-   "date": "2026-12-21",
+   "date": "2026-12-26",
    "url": "https://www.meteojob.com/jobs/57218907?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
   },
   {
